@@ -12,4 +12,4 @@
 * **[Blocks](https://github.com/momoservertw/CorePlus/wiki/Blocks)**
 * **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
 * **[PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)**
-* **[Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
+* **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups)**
