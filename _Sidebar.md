@@ -10,6 +10,5 @@
 ## **Feature**
 * **[Location](https://github.com/momoservertw/CorePlus/wiki/Location)**
 * **[Blocks](https://github.com/momoservertw/CorePlus/wiki/Blocks)**
-* **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups)**
 * **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
 * **[PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)**
