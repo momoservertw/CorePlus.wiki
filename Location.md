@@ -1,4 +1,4 @@
-To specify specific areas or worlds.  
+To specify areas or worlds for other plugins' features.  
 ***
 **Index:**  
 - [Adding Location](#Adding-Location)
