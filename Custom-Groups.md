@@ -1,4 +1,5 @@
-Adding a group name of "Types" for other plugins' features, and making the settings more streamlined.
+Grouping the material or entity types.    
+> Configuration: CorePlus/groups.yml  
 ***
 **Index:**  
 - [Materials](#Materials)
