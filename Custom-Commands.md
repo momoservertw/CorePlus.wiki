@@ -31,12 +31,28 @@ If the command can execute for multiple targets.
 ### Log
 | Type | Format | Depiction | Example |
 | :---: | --- | --- | --- |  
-| log | log: MESSAGE | To add text in the "CorePlus/Logs" | log: Log test |  
-| log-custom | log-custom:PATH:NAME:TIME: MESSAGE | To add text in custom file. | - "log-custom:server//CorePlus_Log//:latest.log: Log" 
-> Path: C://Logs, server//Logs, plugins//Logs  
-> Name: latest.log, settings.yml, players.txt  
-> Time: true, false -> It will add a time in front of the message. Format: "[yyyy/MM/dd HH:mm:ss]: MESSAGE".  
-***
+| log | log: MESSAGE | To add text in the "CorePlus/Logs" | log: Log test
+| log-custom | log-custom:Path:Name: MESSAGE | To add text in custom file. | - "log-custom:plugins//Logs//:latest.log: Log" 
+| log-custom | log-custom:Path:Name:Time: MESSAGE | To add text in custom file. | - "log-custom:server//CorePlus_Log//:latest.log: Log" 
+| log-custom | log-custom:Path:Name:Time:Value: MESSAGE | To add text in custom file. | - "log-custom:server//CorePlus_Log//:latest.log: Log" 
+
+* **Path**
+
+| Type | Depiction | Example |
+| :---: | --- | --- |  
+| Disk | The path of disk.  | **C://Logs**
+| server | The server folder. | **server**//Logs
+| plugins | The plugin folder | **plugins**//CorePlus//Logs
+
+* **Name** - latest.log, settings.yml, players.txt  
+* **Time** - true, false -> It will add a time in front of the message. Format: "[yyyy/MM/dd HH:mm:ss]: MESSAGE". 
+
+* **Value**
+| Type | Depiction |
+| :---: | --- |
+| default | No create new files. |
+| new | Create new file. |
+| zip | The plugin folder |
 ### Custom command
 To send frequently used commands with placeholders.  
 > Special placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
