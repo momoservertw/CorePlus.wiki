@@ -3,9 +3,9 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 ***
 **Index:**  
 - [Types](#Types)
-- [Multiple targets](#Multiple-targets)
 - [Log](#Log)
-- [Custom command](#Custom-command)
+- [Custom](#Custom)
+- [Online Players](#Online-Players)
 ***
 ## Types
 | Type | Depiction | Example |
@@ -21,38 +21,15 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 | particle | Creates a particle on the player's feet. New feature, more settings are coming soon. More information: [Particle](https://github.com/momoservertw/CorePlus/wiki/Particle) | - "particle: Barrier" |
 | sound | Sends a sound to the player. New feature, more settings are coming soon. More information: [Sound](https://github.com/momoservertw/CorePlus/wiki/Sound) | - "sound: Succeed" |  
 ***
-### Multiple targets  
-If the command can execute for multiple targets.
-
-| Type | Depiction | Example |
-| :---: | --- | --- |  
-| all-COMMAND_TYPE | Executes commands for every target. | - "all-message: Message test" |  
-***
 ### Log
 | Type | Format | Depiction | Example |
 | :---: | --- | --- | --- |  
-| log | log: MESSAGE | To add text in the "CorePlus/Logs" | log: Log test
-| log-custom | log-custom:Path:Name: MESSAGE | To add text in custom file. | - "log-custom:plugins//Logs//:latest.log: Log" 
-| log-custom | log-custom:Path:Name:Time: MESSAGE | To add text in custom file. | - "log-custom:server//CorePlus_Log//:latest.log: Log" 
-| log-custom | log-custom:Path:Name:Time:Value: MESSAGE | To add text in custom file. | - "log-custom:server//CorePlus_Log//:latest.log: Log" 
-
-* **Path**
-
-| Type | Depiction | Example |
-| :---: | --- | --- |  
-| Disk | The path of disk.  | **C://Logs**
-| server | The server folder. | **server**//Logs
-| plugins | The plugin folder | **plugins**//CorePlus//Logs
-
-* **Name** - latest.log, settings.yml, players.txt  
-* **Time** - true, false -> It will add a time in front of the message. Format: "[yyyy/MM/dd HH:mm:ss]: MESSAGE". 
-
-* **Value**
-| Type | Depiction |
-| :---: | --- |
-| default | No create new files. |
-| new | Create new file. |
-| zip | The plugin folder |
+| log | log: MESSAGE | To add text in the "CorePlus/Logs" | log: Log test |  
+| log-custom | log-custom:PATH:NAME:TIME: MESSAGE | To add text in custom file. | - "log-custom:server//CorePlus_Log//:latest.log: Log" 
+> Path: C://Logs, server//Logs, plugins//Logs  
+> Name: latest.log, settings.yml, players.txt  
+> Time: true, false -> It will add a time in front of the message. Format: "[yyyy/MM/dd HH:mm:ss]: MESSAGE".  
+***
 ### Custom command
 To send frequently used commands with placeholders.  
 > Special placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
@@ -67,7 +44,6 @@ General:
       cgl: "broadcast: &6Congratulate &e%player% &6use &f%cmd_arg1% &8- &6Get the %cmd_arg2% &7<&f%cmd_arg3%&7>"
       money: "console: money give %player% %cmd_arg1%"
 ```
-**Other plugin settings**
 ```
 Commands:
   # message: &6&lReward&c✤ &fDiamond
@@ -82,4 +58,11 @@ Commands:
   # console: money give %player% 1000
   - "custom: money, 1000"
 ```
+***
+### Online Players
+If the command can execute for all online players.
+
+| Type | Depiction | Example |
+| :---: | --- | --- |  
+| all-COMMAND_TYPE | Executes commands for every online players. | - "all-message: Message test" |  
 ***
