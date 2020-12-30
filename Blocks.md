@@ -1,5 +1,5 @@
 Checking if there are certain blocks nearby. 
-> Configuration: CorePlus/config.yml
+> Configuration file: CorePlus/config.yml
 ***
 **Index:**  
 - [Groups](#Groups)  
