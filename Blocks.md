@@ -34,7 +34,7 @@ General:
 | Types | Description |  
 | --- | --- |  
 | [MATERIAL](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | The material of the block. |  
-| [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml. |  
+| [Custom-Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups) | The materials from groups.yml. |  
 * **Search** - The Searching range form the center.  
 
 | Search | Description | Default |  
