@@ -1,13 +1,13 @@
-To specify areas or worlds for other plugins' features.  
+To specify areas or worlds for other plugins' features.
 ***
 **Index:**  
-- [Adding Location](#Adding-Location)
+- [World List](#World -List)
 - [Area](#Area)
 - [Coordinate Format](#Coordinate-Format)
 - [Radius Format](#Radius-Format)
 ***
-## Adding Location
-You can add "Worlds" or the "Area Name" in CorePlus config.yml.
+## World List
+You can add "Worlds" or the "Area Name".
 ```
 Location:
   - world
@@ -18,40 +18,40 @@ Location:
 | World Type | Description |  
 | --- | --- |  
 | WORLD_NAME | The world name. |  
-| global | All worlds. |
-| Group | The group form "config.yml -> General -> Location". |  
+| Area-Group | The location group form CorePlus configuration. |  
 ***
-## Area
-> The settings is from CorePlus config.yml.
+## Groups
+> Configuration file: CorePlus/config.yml
 ```
 General:
   Location:
-  　NormalWorlds:
+    Example1:
       Worlds:
         - world
+  　Example2:
+      Worlds:
+        - world
+        - world2
       Area:
         X: 1000
         Z: 1000
         Y: ">= 80"
-　  NetherWorlds:
+　  Example3:
       Worlds:
         - world_nether
       Area:
         S: 1000
         Y: ">= 80"
-　  EndWorlds:
+　  Example4:
       Worlds:
         - world_the_end
       Area:
         "!R": 1000
-    OtherWorlds:
-      Worlds:
-        - world_custom
 ```
-> NormalWorlds - World: world, X: ±1000, Z: ±1000, Y: ≥80  
-> NetherWorlds - As same as "NormalWorlds"(radius: squared), but the world is "world_nether".  
-> EndWorlds - World: world_the_end. Outside the radius (round) of "1000" blocks.  
-> OtherWorlds - World: world_custom
+> Example1 - World: world
+> Example2 - World: world, world2; X: ±1000, Z: ±1000, Y: ≥80  
+> Example3 - As same as "NormalWorlds"(radius: squared), but the world is "world_nether".  
+> Example4 - World: world_the_end. Outside the radius (round) of "1000" blocks.  
 ***
 ## Coordinate Format
 ### X: 1000
@@ -63,10 +63,10 @@ General:
 ```Support operator: >, <, =, >=, <=, ==```  
 
 ### Z: "-1000 ~ 1000"
-> Z ➯ "-1000" to "1000".  
+> Z ➯ "-1000" to "1000"  
 
 ### "!Y": ">= 80"
-> "!Y" ➯ Under "80".  
+> "!Y" ➯ Y: "< 80"  
 
 Adding "!" in front of any coordinate will check the opposite coordinate range.  
 You need to bracket up the coordinate if you use it.  
