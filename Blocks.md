@@ -35,17 +35,17 @@ General:
 | Types | Description |  
 | --- | --- |  
 | [MATERIAL](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | The material of the block. |  
-| [Custom-Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups) | The materials from groups.yml. |  
+| [Custom-Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups) | The materials from the group. |  
 * **Search** - The Searching range form the center.  
 
-| Search | Description | Default |  
-| --- | --- | :---: |  
+| Search (Example) | Description | Default |  
+| :---: | --- | :---: |  
 | S: 3 | The horizontal line of the center radius (squared) is within "3" blocks. | 0 | 
 | R: 3 | The horizontal line of the center radius (circle) is within "3" blocks. | 0 |  
 | V: 1 | The vertical line of the center radius is within "1" blocks. | 0 |  
 | Y: 1 | At the vertical of the center. (ex. -1: Below the block, 0: In the block, 1: On the block, 2: Above the block) | 0 |  
 
-* **Ignore** - The ignore group of Blocks.
+* **Ignore** - The ignore group name of Blocks.
 ***
 ## Examples
 ### 1. Nearby Liquid
