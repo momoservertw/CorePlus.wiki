@@ -6,6 +6,7 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 - [Log](#Log)
 - [Custom](#Custom)
 - [Online Players](#Online-Players)
+- [Multiple Commands](#Multiple-Commands)
 ***
 ## Types
 | Type | Depiction | Example |
@@ -65,4 +66,8 @@ If the command can execute for all online players.
 | Type | Depiction | Example |
 | :---: | --- | --- |  
 | all-COMMAND_TYPE | Executes commands for every online players. | - "all-message: Message test" |  
+***
+### Multiple Commands
+Executing multiple commands in one line. Just separating the commands with ";;".  
+` - "console: say line1;;console: say line2"`
 ***
