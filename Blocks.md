@@ -36,15 +36,16 @@ General:
 | --- | --- |  
 | [MATERIAL](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | The material of the block. |  
 | [Custom-Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups) | The materials from the group. |  
-* **Search** - The Searching range form the center.  
+* **Search**
+  * **Type** - The shape of searching.
 
-| Search Type | Description | Example |  
-| :---: | --- | :---: |  
-| Square | The range (square) of the horizontal line. | S: 5 |
-| Round | The range (round) of the horizontal line. | R: 5 |
-| Vertical | The range of the vertical line. | V: 3 |
-| Height  | The height offset of the center. (ex. -1: Below the block, 0: In the block, 1: On the block, 2: Above the block) | H: 1 |
-| Around | The range around the center. | A: 5 |
+| Type | Description
+| :---: | --- | Require
+| Cuboid | ▋(Default) | 
+| Sphere | ⦿
+| Cylinder | ⚫
+| Rectangle | ▯
+| Round | ◯
 
 * **Ignore** - The ignore group name of Blocks.
 ***
