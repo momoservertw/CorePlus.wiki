@@ -19,7 +19,7 @@ General:
         - MAGMA_BLOCK
       Search:
         S: 5
-        Y: 3
+        V: 3
       Ignore:
         - Cold
     Cold:
@@ -28,7 +28,7 @@ General:
         - SNOW_Block
       Search:
         S: 5
-        Y: 3
+        V: 3
 ```
 * **Types** - The target's block types. 
 
@@ -56,7 +56,7 @@ Liquid:
     - WATER
   Search:
     S: 5
-    Y: 3
+    V: 3
 ```
 ### 2. In Wither Rose
 ```
@@ -64,7 +64,7 @@ InWitherRose:
   Types:
     - WITHER_ROSE
   Search:
-    V: 1
+    Y: 1
 ```
 ### 3. Nearby Monument
 ```
@@ -75,7 +75,7 @@ Monument:
     - PRISMARINE_BRICKS
   Search:
     S: 5
-    Y: 5
+    V: 5
 ```
 ### 4. Nearby Hay
 ```
@@ -84,6 +84,6 @@ Hay:
     - HAY_BLOCK
   Search:
     S: 3
-    Y: 2
+    V: 2
 ```
 ***
