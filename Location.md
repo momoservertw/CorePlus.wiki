@@ -1,5 +1,6 @@
 To specify areas or worlds for other plugins' features.  
 Testing Command: `/crp test location <group>`  
+> Configuration file: CorePlus/config.yml
 ***
 **Index:**  
 - [World List](#World-List)
