@@ -1,4 +1,5 @@
 Checking if there are certain blocks nearby. 
+> Testing Command: /crp test blocks <GROUP>
 > Configuration file: CorePlus/config.yml
 ***
 **Index:**  
