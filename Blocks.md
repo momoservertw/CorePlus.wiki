@@ -36,18 +36,25 @@ General:
 | --- | --- |  
 | [MATERIAL](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | The material of the block. |  
 | [Custom-Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups) | The materials from the group. |  
-* **Search**
-  * **Type** - The shape of searching.
-
-| Type | Description
-| :---: | --- | Require
-| Cuboid | ▋(Default) | 
-| Sphere | ⦿
-| Cylinder | ⚫
-| Rectangle | ▯
-| Round | ◯
 
 * **Ignore** - The ignore group name of Blocks.
+* **Search**
+  * **Mode** - The shape of searching range.
+
+| Mode | Description
+| :---: | --- |
+| Cuboid | 【Default】❑
+| Sphere | ⦿
+| Cylinder | ❍
+
+  * **Values** - The value of "X", "Y", "Z".
+| Values | Description | Default
+| :---: | --- | --- |
+| X | The value of "X" coordinate from negative to positive from the center.
+| Z | The value of "Z" coordinate from negative to positive. 
+| Y | The value of "Y" coordinate from negative to positive. 
+| H | The
+| R | The value of "X" and "Z" coordinate from negative to positive.
 ***
 ## Examples
 ### 1. Nearby Liquid
