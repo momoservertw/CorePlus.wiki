@@ -3,6 +3,12 @@ Checking if there are certain blocks nearby.
 ***
 **Index:**  
 - [Groups](#Groups)  
+- [Shape Examples](#Shape-Examples)
+  - [1. Cuboid](1-Cuboid)
+  - [2. Cube](2-Cube)
+  - [3. Sphere](3-Sphere)
+  - [4. Cylinder](4-Cylinder)
+  - [5. Round](5-Round)
 - [Examples](#Examples)  
   - [1. Nearby Something](#1-Nearby-Something)
   - [2. In Wither Rose](#2-In-Wither-Rose)
@@ -45,21 +51,75 @@ General:
 * **Search**
   * **Mode** - The shape of searching range.
 
-| Mode | Description
-| :---: | --- |
-| Cuboid | ❑ 【Default】
-| Sphere | ⦿
-| Cylinder | ❍
+| Mode | Description | Available Values
+| :---: | :---: | :---: 
+| Cuboid | ❑ 【Default】 | X, Y, Z, R, H
+| Sphere | ⦿ | R
+| Cylinder | ❍ | R, H
 
   * **Values** - The value of "X", "Y", "Z".
 
 | Values | Description
 | :---: | --- |
-| X | -x ← center → +x
-| Z | -z ← center → +z
-| Y | -y ↓ center ↑ +y
+| X | ← • →
+| Z | ← • →
+| Y | ↓ • ↑
+| R | ◜ • ◝
 | H | The height of "Y".
-| R | The fixed range of "X", "Z", "Y". The value of "Y" can be overrode.
+***
+## Shape Examples
+### 1. Cuboid
+```
+Cuboid:
+  Types:
+    - STONE
+  Search:
+    Values:
+      X: 2
+      Z: 4
+      Y: 1
+```
+### 2. Cube
+```
+Cube:
+  Types:
+    - STONE
+  Search:
+  Values:
+    R: 5
+```
+### 3. Sphere
+```
+Sphere:
+  Types:
+    - STONE
+  Search:
+    Mode: Sphere
+    Values:
+      R: 5
+```
+### 4. Cylinder
+```
+Cylinder:
+  Types:
+    - STONE
+  Search:
+    Mode: Cylinder
+    Values:
+      R: 5
+      Y: 5
+```
+### 5. Round
+```
+Round:
+  Types:
+    - STONE
+  Search:
+    Mode: Cylinder
+    Values:
+      R: 5
+      H: 1
+```
 ***
 ## Examples
 ### 1. Nearby Something
