@@ -38,12 +38,13 @@ General:
 | [Custom-Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups) | The materials from the group. |  
 * **Search** - The Searching range form the center.  
 
-| Search (Example) | Description | Default |  
+| Search (Example) | Description | Example |  
 | :---: | --- | :---: |  
-| S: 3 | The horizontal line of the center radius (squared) is within "3" blocks. | 0 | 
-| R: 3 | The horizontal line of the center radius (circle) is within "3" blocks. | 0 |  
-| V: 1 | The vertical line of the center radius is within "1" blocks. | 0 |  
-| Y: 1 | At the vertical of the center. (ex. -1: Below the block, 0: In the block, 1: On the block, 2: Above the block) | 0 |  
+| Square | The horizontal line of the center radius (square) is within "3" blocks. | S: 3 |
+| Round | The horizontal line of the center radius (round) is within "3" blocks. | R: 3 |
+| Vertical | The vertical line of the center radius is within "1" blocks. | V: 0 |
+| High | At the vertical of the center. (ex. -1: Below the block, 0: In the block, 1: On the block, 2: Above the block) | H: 1 |
+| Around | Within a radius of "3" blocks. | A: 3 |
 
 * **Ignore** - The ignore group name of Blocks.
 ***
@@ -64,7 +65,7 @@ InWitherRose:
   Types:
     - WITHER_ROSE
   Search:
-    Y: 1
+    H: 1
 ```
 ### 3. Nearby Monument
 ```
