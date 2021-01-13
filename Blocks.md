@@ -68,8 +68,9 @@ Nearby-Something:
   Types:
     - STONE
   Search:
-    R: 5
-    V: 3
+    Values:
+      R: 5
+      V: 3
 ```
 ### 2. In Wither Rose
 ```
@@ -77,7 +78,8 @@ In-Wither-Rose:
   Types:
     - WITHER_ROSE
   Search:
-    H: 1
+    Values:
+      H: 1
 ```
 ### 3. Beside Piston
 ```
@@ -86,6 +88,7 @@ Beside-Piston:
     - PISTON
     - STICKY_PISTON
   Search:
-    R: 1
+    Values:
+      R: 1
 ```
 ***
