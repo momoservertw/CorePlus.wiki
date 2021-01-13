@@ -6,8 +6,7 @@ Checking if there are certain blocks nearby.
 - [Examples](#Examples)  
   - [1. Nearby Liquid](#1-Nearby-Liquid)
   - [2. In Wither Rose](#2-In-Wither-Rose)
-  - [3. Nearby Monument](#3-Nearby-Monument)
-  - [4. Nearby Hay](#4-Nearby-Hay)
+  - [
 ***
 ## Groups
 ```
@@ -18,8 +17,10 @@ General:
         - LAVA
         - MAGMA_BLOCK
       Search:
-        S: 5
-        V: 3
+        Mode: Cuboid
+        Values:
+          R: 5
+          Y: 3
       Ignore:
         - Cold
     Cold:
@@ -27,8 +28,11 @@ General:
         - SNOW
         - SNOW_Block
       Search:
-        S: 5
-        V: 3
+        Mode: Cylinder
+        Values:
+          X: 5
+          Z: 10
+          H: 1
 ```
 * **Types** - The target's block types. 
 
@@ -43,56 +47,45 @@ General:
 
 | Mode | Description
 | :---: | --- |
-| Cuboid | 【Default】❑
+| Cuboid | ❑ 【Default】
 | Sphere | ⦿
 | Cylinder | ❍
 
   * **Values** - The value of "X", "Y", "Z".
-| Values | Description | Default
-| :---: | --- | --- |
-| X | The value of "X" coordinate from negative to positive from the center.
-| Z | The value of "Z" coordinate from negative to positive. 
-| Y | The value of "Y" coordinate from negative to positive. 
-| H | The
-| R | The value of "X" and "Z" coordinate from negative to positive.
+
+| Values | Description
+| :---: | --- |
+| X | -x ← center → +x
+| Z | -z ← center → +z
+| Y | -y ↓ center ↑ +y
+| H | The height of "Y".
+| R | The fixed range of "X", "Z", "Y". The value of "Y" can be overrode.
 ***
 ## Examples
-### 1. Nearby Liquid
+### 1. Nearby Something
 ```
-Liquid:
+Nearby-Something:
   Types:
-    - LAVA
-    - WATER
+    - STONE
   Search:
-    S: 5
+    R: 5
     V: 3
 ```
 ### 2. In Wither Rose
 ```
-InWitherRose:
+In-Wither-Rose:
   Types:
     - WITHER_ROSE
   Search:
     H: 1
 ```
-### 3. Nearby Monument
+### 3. Beside Piston
 ```
-Monument:
+Beside-Piston:
   Types:
-    - PRISMARINE
-    - DARK_PRISMARINE
-    - PRISMARINE_BRICKS
+    - PISTON
+    - STICKY_PISTON
   Search:
-    S: 5
-    V: 5
-```
-### 4. Nearby Hay
-```
-Hay:
-  Types:
-    - HAY_BLOCK
-  Search:
-    S: 3
-    V: 2
+    R: 1
 ```
 ***
