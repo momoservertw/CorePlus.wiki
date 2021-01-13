@@ -4,7 +4,7 @@ Checking if there are certain blocks nearby.
 **Index:**  
 - [Groups](#Groups)  
 - [Examples](#Examples)  
-  - [1. Nearby Liquid](#1-Nearby-Liquid)
+  - [1. Nearby Something](#1-Nearby-Something)
   - [2. In Wither Rose](#2-In-Wither-Rose)
   - [3. Beside Piston](#3-Beside-Piston)
 ***
