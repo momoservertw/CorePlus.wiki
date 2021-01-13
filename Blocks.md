@@ -6,7 +6,7 @@ Checking if there are certain blocks nearby.
 - [Examples](#Examples)  
   - [1. Nearby Liquid](#1-Nearby-Liquid)
   - [2. In Wither Rose](#2-In-Wither-Rose)
-  - [
+  - [3. Beside Piston](#3-Beside-Piston)
 ***
 ## Groups
 ```
