@@ -39,4 +39,17 @@ Other | Description | Example
 %random_number%NUMBER%| To get a random number.	| 1120
 %random_player% | To get a random online player. | AllBye
 %random_player_except%player1,player2% | To get a random online player except for the players. | Momocraft
+
+EntityPlus | Description | Example
+--- | --- | ---
+%entity%| To get the type of entity or spawner. | ZOMBIE
+%entity_display_name% | To get the display name of this entity or spawner. | Zombie
+%new_entity% | To get the type of new entity or spawner. | ZOMBIE
+%new_entity_display_name% | To get the display name of the new entity. | Zombie
+%targets% | To get the nearby players' names. | Momocraft, AllBye, hunagge0513
+
+PlayerdataPlus | Description | Example
+--- | --- | ---
+%nick%| To get the input nick of player. | Momo
+%color% | To get color code of nick. | a
 ***
