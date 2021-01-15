@@ -68,7 +68,7 @@ If the command can execute for all online players.
 | all-COMMAND_TYPE | Executes commands for every online players. | - "all-message: Message test" |  
 ***
 ### Multiple Players
-If the command can execute for all target players.
+If the command can execute for all target players. If the feature has multiple target like nearby players.
 
 | Type | Depiction | Example |
 | :---: | --- | --- |  
