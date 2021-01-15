@@ -67,6 +67,13 @@ If the command can execute for all online players.
 | :---: | --- | --- |  
 | all-COMMAND_TYPE | Executes commands for every online players. | - "all-message: Message test" |  
 ***
+### Multiple Players
+If the command can execute for all target players.
+
+| Type | Depiction | Example |
+| :---: | --- | --- |  
+| targets-COMMAND_TYPE | Executes commands for every target players. | - "target-message: Message test" |  
+***
 ### Multiple Commands
 Executing multiple commands in one line. Just separating the commands with "**;;**".  
 ` - "console: say line1;;console: say line2"`
