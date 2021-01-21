@@ -1,9 +1,8 @@
 **Using command to send advance sounds.**  
 
-| Type | Format | Depiction | Example
+| Type | Format | Depiction | Command Example
 | :---: | --- | --- | --- | 
-| sound | sound: Group| To display a particle. | sound: SlimeJump  
-
+| sound | sound: Group| To display a particle. | - "sound: SlimeJump"  
 ```
 Sound:
   SlimeJump:
