@@ -9,28 +9,65 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 - [Multiple Commands](#Multiple-Commands)
 ***
 ## Types
-| Type | Depiction | Example |
+ Type | Depiction | Example
 | :---: | --- | --- |  
-| Player command | Executes the player command. | - "player: msg %player% Player command test" |   
-| Console command | Executes the command by server. |- "console: say Console command test" |  
-| BungeeCord command | Executes BungeeCord command. | - "bungee: alert Bungee command test" |  
-| Operator command | Executes the player command as operator. It will bypass that command permission. | - "op: give %player% stick" |  
-| Chat | Executes the player | - "chat: Chat test" | 
-| Message | Sends message to player. | - "message: Message test" |  
-| Broadcast | Sends the message to all players. | - "broadcast: Broadcast message test" |  
-| [Title](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Title-Message) | Sends a title message to the player. Using "/n", or " /n " to separate the title and subtitle. | - "title: Titile /n Subtitle" 
-| [Action Bar](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Title-Message) | Sends a action bar message to the player. | - "title: Titile /n Subtitle" 
-| Print | Sends the message to console. | - "print: Print message test" |  
-| [Log](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Log) | To add text in the "CorePlus/Logs" | - "log: Log test" |
-| [Particle ](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Particle) | Creates a particle on the player's feet. | - "particle: Barrier" 
-| [Sound](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Sound) | Sends a sound to the player. | - "sound: Succeed" |  |  
-| [Custom Command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a sound to the player. | - "custom: reward, Gold" |  |  
+Player command | Executes the player command. | player: msg %player% Player command test
+Console command | Executes the command by server. | console: say Console command test
+BungeeCord command | Executes BungeeCord command. | bungee: alert Bungee command test
+Operator command | Executes the player command as operator. It will bypass that command permission. | op: give %player% stick 
+Chat | Executes the player | chat: Chat test
+Message | Sends message to player. | message: Message test
+Broadcast | Sends the message to all players. | broadcast: Broadcast message test
+[Title](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Title-Message) | Sends a title message to the player. Using "/n", or " /n " to separate the title and subtitle. | title: Titile /n Subtitle
+[Action Bar](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Title-Message) | Sends a action bar message to the player. | actionbar: Action Bar test
+Print | Sends the message to console. | - "print: Print message test" |  
+[Log](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Log) | To add text in the "CorePlus/Logs" | log: Log test
+[Particle ](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Particle) | Creates a particle on the player's feet. | particle: Barrier
+[Sound](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Sound) | Sends a sound to the player. | sound: Succeed  
+[Custom Command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a sound to the player. | custom: reward, Gold"
+***
+### Action Bar
+| Type | Format | Depiction | Example |
+| :---: | --- | --- | --- | 
+| actionbar | actionbar: Message | Sends a action bar message to the player. | action-bar: This is Action Bar message. |  
+| actionbar-custom  | actionbar-custon: Group, Message | Sends a formatted action bar message to the player. | actionbar-custom: shutdown, The server will shut down after 10 second. |  
+
+```
+CorePlus/config.yml
+
+Action-Bar:
+  ShutDown:
+    Times: 4
+    Interval: 50
+```
+* **ShutDown** - The group name.
+* **Times** - The execute times.
+* **Interval** - The interval between next execution.
+***
+### Title Message
+| Type | Format | Depiction | Example |
+| :---: | --- | --- | --- | 
+| title | title: Title /n Subtitle | Sends a action bar message to the player. | action-bar: This is Action Bar message. |  
+| title-custom  | title-custom: Group, Message | Sends a formatted action bar message to the player. | -actionbar-custom: ShutDown, The server will shut down after 10 second." |  
+```
+CorePlus/config.yml
+
+Title-Message:
+  Winner:
+    Stay: 70
+    FadeIn: 10
+    FadeOut: 20
+```
+* **Winner** - The group name.
+* **Stay** - The  time in ticks for titles to stay.
+* **FadeIn** - The time in ticks for titles to fade in.
+* **FadeOut** - The time in ticks for titles to fade out.
 ***
 ### Log
-| Type | Format | Depiction | Example |
+Type | Format | Depiction | Example
 | :---: | --- | --- | --- |  
-| log | log: Message | To add text in the "CorePlus/Logs" | log: Log test |  
-| log-custom | log-custom: Group, MESSAGE | To add text in custom file. | - "log-custom: CorePlus, Test" 
+log | log: Message | To add text in the "CorePlus/Logs" | log: Log test
+log-custom | log-custom: Group, Message| To add text in custom file. | log-custom: CorePlus, Test
 
 ```
 CorePlus/config.yml
@@ -50,11 +87,10 @@ Logs:
 * **New-File** - To create a new file every day and rename the old file.  
 * **Zip** - To compress the old renamed file.  
 ***
-### Action Bar
+### Particle
 | Type | Format | Depiction | Example |
 | :---: | --- | --- | --- | 
-| actionbar | actionbar: Message | Sends a action bar message to the player. | - "action-bar: This is Action Bar message." |  
-| actionbar-custom  | actionbar-custon: Group, Message | Sends a formatted action bar message to the player. | - "actionbar-custom: shutdown, The server will shut down after 10 second." |  
+| particle | particle: Group| To display a particle. | particle: Barrier |  
 
 ```
 CorePlus/config.yml
@@ -65,28 +101,8 @@ Action-Bar:
     Interval: 50
 ```
 * **ShutDown** - The group name.
-* **Run**
-  * **Times** - The execute times.
-  * **Interval** - The interval between next execution.
-***
-### Title Message
-| Type | Format | Depiction | Example |
-| :---: | --- | --- | --- | 
-| title | title: Title /n Subtitle | Sends a action bar message to the player. | - "action-bar: This is Action Bar message." |  
-| title-custom  | title-custom: Group, Message | Sends a formatted action bar message to the player. | - "actionbar-custom: ShutDown, The server will shut down after 10 second." |  
-```
-CorePlus/config.yml
-
-Title-Message:
-  Winner:
-    Stay: 70
-    FadeIn: 10
-    FadeOut: 20
-```
-* **Winner** - The group name.
-* **Stay** - The  time in ticks for titles to stay.
-* **FadeIn** - The time in ticks for titles to fade in.
-* **FadeOut** - The time in ticks for titles to fade out.
+* **Times** - The execute times.
+* **Interval** - The interval between next execution.
 ***
 ### Custom Command
 To send frequently used commands with placeholders.  
