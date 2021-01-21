@@ -1,4 +1,4 @@
-**To send advance sounds.**  
+**Using command to send advance sounds.**  
 
 | Type | Format | Depiction | Example
 | :---: | --- | --- | --- | 
