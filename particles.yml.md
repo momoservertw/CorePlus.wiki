@@ -1,7 +1,7 @@
 **Using command to display advance particles.**  
 **This feature is not very complete yet.**
 
-| Type | Format | Depiction | Example |
+| Type | Format | Depiction | Command Example |
 | :---: | --- | --- | --- | 
 | particle | particle: Group| To display a particle. | particle: Barrier |  
 
