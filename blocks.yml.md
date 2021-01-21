@@ -46,9 +46,10 @@ General:
 | Types | Description |  
 | --- | --- |  
 | [MATERIAL](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | The material of the block. |  
-| [Custom-Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups) | The materials from the group. |  
+| [Groups](https://github.com/momoservertw/CorePlus/wiki/group.yml) | The materials from group.yml. |  
 
 * **Ignore** - The ignore group name of Blocks.
+***
 * **Search**
   * **Mode** - The shape of searching range.
 
@@ -57,7 +58,7 @@ General:
 | Cuboid | ❑ 【Default】 | X, Y, Z, R, H
 | Sphere | ⦿ | R
 | Cylinder | ❍ | R, H
-
+***
   * **Values** - The value of "X", "Y", "Z".
 
 | Values | Description
