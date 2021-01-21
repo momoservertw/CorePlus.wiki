@@ -2,8 +2,8 @@
 
 Type | Format | Depiction | Command Example
 | :---: | --- | --- | ---
-log | log: Message | To add text in the "CorePlus/Logs". You shouldn't remove the Default group. | log: Log Test
-log-custom | log-custom: Group, Message| To add text in custom file. | log-custom: CorePlus, Log Test
+log | log: Message | To add text in the "CorePlus/Logs". You shouldn't remove the Default group. | - "log: Log Test"
+log-custom | log-custom: Group, Message| To add text in custom file. | - "log-custom: CorePlus, Log Test"
 
 ```
 Logs:
