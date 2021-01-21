@@ -93,16 +93,22 @@ Logs:
 | particle | particle: Group| To display a particle. | particle: Barrier |  
 
 ```
-CorePlus/config.yml
+CorePlus/particle.yml
 
-Action-Bar:
-  ShutDown:
-    Times: 4
-    Interval: 50
+Particles:
+  Slime:
+    Type: SLIME
+    Amount: 3
+    Run:
+      Times: 8
+      Interval: 20
 ```
-* **ShutDown** - The group name.
-* **Times** - The execute times.
-* **Interval** - The interval between next execution.
+* **Slime** - The group name.
+* **Type** - The [particle type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
+* **Amount** - The amount of particle.
+* **Run**
+  * **Times** - The execute times.
+  * **Interval** - The interval between next execution.
 ***
 ### Custom Command
 To send frequently used commands with placeholders.  
