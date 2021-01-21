@@ -1,4 +1,4 @@
-To specify areas or worlds for other plugins' features.  
+**To specify areas or worlds.**  
 Test Command: `/crp test location <group>`  
 > Configuration file: CorePlus/config.yml
 ***
@@ -20,10 +20,9 @@ Location:
 | World Type | Description |  
 | --- | --- |  
 | WORLD_NAME | The world name. |  
-| Area-Group | The location group form CorePlus configuration. |  
+| Group | The location group form location.yml. |  
 ***
 ## Groups
-> Configuration file: CorePlus/config.yml
 ```
 General:
   Location:
