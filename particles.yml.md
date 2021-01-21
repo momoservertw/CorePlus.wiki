@@ -3,7 +3,7 @@
 
 | Type | Format | Depiction | Command Example |
 | :---: | --- | --- | --- | 
-| particle | particle: Group| To display a particle. | particle: Barrier |  
+| particle | particle: Group| To display a particle. | - "particle: Barrier" |  
 
 ```
 Particles:
