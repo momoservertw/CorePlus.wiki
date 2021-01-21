@@ -19,96 +19,12 @@ Chat | Executes the player | chat: Chat test
 Message | Sends message to player. | message: Message test
 Broadcast | Sends the message to all players. | broadcast: Broadcast message test
 [Title Message](https://github.com/momoservertw/CorePlus/wiki/Title-Message) | Sends a title message to the player. Using "/n", or " /n " to separate the title and subtitle. | title: Titile /n Subtitle
-[Action Bar](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Action-Bar) | Sends a action bar message to the player. | actionbar: Action Bar test
+[Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | Sends a action bar message to the player. | actionbar: Action Bar test
 Print | Sends the message to console. | - "print: Print message test" |  
-[Log](https://github.com/momoservertw/CorePlus/wiki/Logs) | To add text in the "CorePlus/Logs" | log: Log test
-[Particle](https://github.com/momoservertw/CorePlus/wiki/Particle) | Creates a particle on the player's feet. | particle: Barrier
-[Sound](https://github.com/momoservertw/CorePlus/wiki/Sound) | Sends a sound to the player. | sound: Succeed  
+[Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | To add text in the "CorePlus/Logs" | log: Log test
+[Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | Creates a particle on the player's feet. | particle: Barrier
+[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to the player. | sound: Succeed  
 [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a sound to the player. | custom: reward, Gold"
-***
-### Action Bar
-| Type | Format | Depiction | Example |
-| :---: | --- | --- | --- | 
-| actionbar | actionbar: Message | Sends a action bar message to the player. | action-bar: This is Action Bar message. |  
-| actionbar-custom  | actionbar-custon: Group, Message | Sends a formatted action bar message to the player. | actionbar-custom: shutdown, The server will shut down after 10 second. |  
-
-```
-CorePlus/config.yml
-
-Action-Bar:
-  ShutDown:
-    Times: 4
-    Interval: 50
-```
-* **ShutDown** - The group name.
-* **Times** - The execute times.
-* **Interval** - The interval between next execution.
-***
-### Title Message
-| Type | Format | Depiction | Example |
-| :---: | --- | --- | --- | 
-| title | title: Title /n Subtitle | Sends a action bar message to the player. | action-bar: This is Action Bar message. |  
-| title-custom  | title-custom: Group, Message | Sends a formatted action bar message to the player. | -actionbar-custom: ShutDown, The server will shut down after 10 second." |  
-```
-CorePlus/config.yml
-
-Title-Message:
-  Winner:
-    Stay: 70
-    FadeIn: 10
-    FadeOut: 20
-```
-* **Winner** - The group name.
-* **Stay** - The  time in ticks for titles to stay.
-* **FadeIn** - The time in ticks for titles to fade in.
-* **FadeOut** - The time in ticks for titles to fade out.
-***
-### Log
-Type | Format | Depiction | Example
-| :---: | --- | --- | --- |  
-log | log: Message | To add text in the "CorePlus/Logs" | log: Log test
-log-custom | log-custom: Group, Message| To add text in custom file. | log-custom: CorePlus, Test
-
-```
-CorePlus/config.yml
-
-Logs:
-  Default:
-    Path: "plugins//CorePlus//Logs"
-    Name: "latest.log"
-    Time: true
-    New-File: false
-    Zip: false
-```
-* **Path** - The path of folder. For example, C://Logs, server//Logs, plugins//Logs.  
-* **Name** - The name of log. For examole, latest.log, settings.yml, players.txt  
-* **New-File** - Create a new file every day and rename the old file.  
-* **Time** - To add a time in front of the message. Format: "[yyyy/MM/dd HH:mm:ss]: Message".  
-* **New-File** - To create a new file every day and rename the old file.  
-* **Zip** - To compress the old renamed file.  
-***
-### Particle
-| Type | Format | Depiction | Example |
-| :---: | --- | --- | --- | 
-| particle | particle: Group| To display a particle. | particle: Barrier |  
-
-```
-CorePlus/particle.yml
-
-Particles:
-  Slime:
-    Type: SLIME
-    Amount: 3
-    Run:
-      Times: 8
-      Interval: 20
-```
-* **Slime** - The group name.
-* **Type** - The [particle type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
-* **Amount** - The amount of particle.
-* **Run**
-  * **Times** - The execute times.
-  * **Interval** - The interval between next execution.
 ***
 ### Custom Command
 To send frequently used commands with placeholders.  
