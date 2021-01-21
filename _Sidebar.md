@@ -16,3 +16,5 @@
 * **[Logs](https://github.com/momoservertw/CorePlus/wiki/logs.yml)**
 * **[Particles](https://github.com/momoservertw/CorePlus/wiki/particles.yml)**
 * **[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml)**
+* **[Action Bars](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml)**
+* **[Title Messages](https://github.com/momoservertw/CorePlus/wiki/title_messages.yml)**
