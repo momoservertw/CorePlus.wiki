@@ -1,4 +1,4 @@
-**To send advance particle.**  
+**To display advance particles.**  
 **This feature is not very complete yet.**
 
 | Type | Format | Depiction | Example |
