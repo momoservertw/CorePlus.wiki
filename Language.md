@@ -1,5 +1,5 @@
-**Translating the placeholders of vanilla Item, Entity, Enchantment name to player client language.**
-**(Only for my plugins.)**
+**Translating the placeholders of vanilla Item, Entity, Enchantment name to player client language.**  
+*Only affect to my plugins*
 ```
 Language:
   Enable: true
