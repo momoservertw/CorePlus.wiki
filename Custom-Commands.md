@@ -11,27 +11,84 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 ## Types
 | Type | Depiction | Example |
 | :---: | --- | --- |  
-| print | Sends the message to console. | - "print: Print message test" |  
-| broadcast | Sends the message to all players. | - "broadcast: Broadcast message test" |  
-| console | Executes the command by server. |- "console: say Console command test" |  
-| bungee | Executes BungeeCord command. | - "bungee: alert Bungee command test" |  
-| message | Sends message to player. | - "message: Message test" |  
-| player | Executes the player command. | - "player: msg %player% Player command test" |  
-| chat | Executes the player | - "chat: Chat test" |
-| op | Executes the player command as operator. It will bypass that command permission. | - "op: give %player% stick" |  
-| particle | Creates a particle on the player's feet. New feature, more settings are coming soon. More information: [Particle](https://github.com/momoservertw/CorePlus/wiki/Particle) | - "particle: Barrier" |
-| sound | Sends a sound to the player. New feature, more settings are coming soon. More information: [Sound](https://github.com/momoservertw/CorePlus/wiki/Sound) | - "sound: Succeed" |  
+| Player command | Executes the player command. | - "player: msg %player% Player command test" |   
+| Console command | Executes the command by server. |- "console: say Console command test" |  
+| BungeeCord command | Executes BungeeCord command. | - "bungee: alert Bungee command test" |  
+| Operator command | Executes the player command as operator. It will bypass that command permission. | - "op: give %player% stick" |  
+| Chat | Executes the player | - "chat: Chat test" | 
+| Message | Sends message to player. | - "message: Message test" |  
+| Broadcast | Sends the message to all players. | - "broadcast: Broadcast message test" |  
+| [Title](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Title-Message) | Sends a title message to the player. Using "/n", or " /n " to separate the title and subtitle. | - "title: Titile /n Subtitle" 
+| [Action Bar](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Title-Message) | Sends a action bar message to the player. | - "title: Titile /n Subtitle" 
+| Print | Sends the message to console. | - "print: Print message test" |  
+| [Log](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Log) | To add text in the "CorePlus/Logs" | - "log: Log test" |
+| [Particle ](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Particle) | Creates a particle on the player's feet. | - "particle: Barrier" 
+| [Sound](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Sound) | Sends a sound to the player. | - "sound: Succeed" |  |  
+| [Custom Command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a sound to the player. | - "custom: reward, Gold" |  |  
 ***
 ### Log
 | Type | Format | Depiction | Example |
 | :---: | --- | --- | --- |  
-| log | log: MESSAGE | To add text in the "CorePlus/Logs" | log: Log test |  
-| log-custom | log-custom:PATH:NAME:TIME: MESSAGE | To add text in custom file. | - "log-custom:server//CorePlus_Log//:latest.log: Log" 
-> Path: C://Logs, server//Logs, plugins//Logs  
-> Name: latest.log, settings.yml, players.txt  
-> Time: true, false -> It will add a time in front of the message. Format: "[yyyy/MM/dd HH:mm:ss]: MESSAGE".  
+| log | log: Message | To add text in the "CorePlus/Logs" | log: Log test |  
+| log-custom | log-custom: Group, MESSAGE | To add text in custom file. | - "log-custom: CorePlus, Test" 
+
+```
+CorePlus/config.yml
+
+Logs:
+  Default:
+    Path: "plugins//CorePlus//Logs"
+    Name: "latest.log"
+    Time: true
+    New-File: false
+    Zip: false
+```
+* **Path** - The path of folder. For example, C://Logs, server//Logs, plugins//Logs.  
+* **Name** - The name of log. For examole, latest.log, settings.yml, players.txt  
+* **New-File** - Create a new file every day and rename the old file.  
+* **Time** - To add a time in front of the message. Format: "[yyyy/MM/dd HH:mm:ss]: Message".  
+* **New-File** - To create a new file every day and rename the old file.  
+* **Zip** - To compress the old renamed file.  
 ***
-### Custom command
+### Action Bar
+| Type | Format | Depiction | Example |
+| :---: | --- | --- | --- | 
+| actionbar | actionbar: Message | Sends a action bar message to the player. | - "action-bar: This is Action Bar message." |  
+| actionbar-custom  | actionbar-custon: Group, Message | Sends a formatted action bar message to the player. | - "actionbar-custom: shutdown, The server will shut down after 10 second." |  
+
+```
+CorePlus/config.yml
+
+Action-Bar:
+  ShutDown:
+    Times: 4
+    Interval: 50
+```
+* **ShutDown** - The group name.
+* **Run**
+  * **Times** - The execute times.
+  * **Interval** - The interval between next execution.
+***
+### Title Message
+| Type | Format | Depiction | Example |
+| :---: | --- | --- | --- | 
+| title | title: Title /n Subtitle | Sends a action bar message to the player. | - "action-bar: This is Action Bar message." |  
+| title-custom  | title-custom: Group, Message | Sends a formatted action bar message to the player. | - "actionbar-custom: ShutDown, The server will shut down after 10 second." |  
+```
+CorePlus/config.yml
+
+Title-Message:
+  Winner:
+    Stay: 70
+    FadeIn: 10
+    FadeOut: 20
+```
+* **Winner** - The group name.
+* **Stay** - The  time in ticks for titles to stay.
+* **FadeIn** - The time in ticks for titles to fade in.
+* **FadeOut** - The time in ticks for titles to fade out.
+***
+### Custom Command
 To send frequently used commands with placeholders.  
 > Special placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
 
