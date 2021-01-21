@@ -9,10 +9,10 @@
 
 ## **Feature**
 * **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
-* **[Location](https://github.com/momoservertw/CorePlus/wiki/Location)**
-* **[Blocks](https://github.com/momoservertw/CorePlus/wiki/Blocks)**
 * **[PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)**
-* **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups)**
+* **[Location](https://github.com/momoservertw/CorePlus/wiki/location.yml)**
+* **[Blocks](https://github.com/momoservertw/CorePlus/wiki/blocks.yml)**
+* **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/groups.yml)**
 * **[Logs](https://github.com/momoservertw/CorePlus/wiki/logs.yml)**
 * **[Particles](https://github.com/momoservertw/CorePlus/wiki/particles.yml)**
 * **[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml)**
