@@ -1,4 +1,4 @@
-**Grouping type of entity, material, MythicMobs...  **
+**Grouping type of entity, material, MythicMobs...**
 ***
 **Index:**  
 - [Materials](#Materials)
