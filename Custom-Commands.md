@@ -1,9 +1,8 @@
-Commands can be executed by following types.  
+**Commands can be executed by following types.**  
 Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholders).
 ***
 **Index:**  
 - [Types](#Types)
-- [Log](#Log)
 - [Custom](#Custom)
 - [Online Players](#Online-Players)
 - [Multiple Commands](#Multiple-Commands)
