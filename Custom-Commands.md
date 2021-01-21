@@ -18,13 +18,13 @@ Operator command | Executes the player command as operator. It will bypass that 
 Chat | Executes the player | chat: Chat test
 Message | Sends message to player. | message: Message test
 Broadcast | Sends the message to all players. | broadcast: Broadcast message test
-[Title](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Title-Message) | Sends a title message to the player. Using "/n", or " /n " to separate the title and subtitle. | title: Titile /n Subtitle
-[Action Bar](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Title-Message) | Sends a action bar message to the player. | actionbar: Action Bar test
+[Title Message](https://github.com/momoservertw/CorePlus/wiki/Title-Message) | Sends a title message to the player. Using "/n", or " /n " to separate the title and subtitle. | title: Titile /n Subtitle
+[Action Bar](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Action-Bar) | Sends a action bar message to the player. | actionbar: Action Bar test
 Print | Sends the message to console. | - "print: Print message test" |  
-[Log](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Log) | To add text in the "CorePlus/Logs" | log: Log test
-[Particle ](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Particle) | Creates a particle on the player's feet. | particle: Barrier
-[Sound](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Sound) | Sends a sound to the player. | sound: Succeed  
-[Custom Command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a sound to the player. | custom: reward, Gold"
+[Log](https://github.com/momoservertw/CorePlus/wiki/Logs) | To add text in the "CorePlus/Logs" | log: Log test
+[Particle](https://github.com/momoservertw/CorePlus/wiki/Particle) | Creates a particle on the player's feet. | particle: Barrier
+[Sound](https://github.com/momoservertw/CorePlus/wiki/Sound) | Sends a sound to the player. | sound: Succeed  
+[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a sound to the player. | custom: reward, Gold"
 ***
 ### Action Bar
 | Type | Format | Depiction | Example |
