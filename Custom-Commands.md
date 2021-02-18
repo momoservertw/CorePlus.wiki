@@ -44,28 +44,6 @@ condition: ..., {false}command
 | condition: %server_name%!=lobby, {true}command1{false}command2 | %server_name%=survival | command1
 | condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, {true}command1{false}command2 | %server_name%=lobby | command1
 ***
-### Custom Placeholder
-`Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
-`Or: "{|}"`  
-`And: "{&}"`
-```
-$calculate: ...$
-$condition: ..., value$
-$condition: ..., value1{false}value2$
-$condition: ..., {true}value1{false}value2$
-$condition: ..., {false}value$
-```
-
-| Example | Input | Output |
-| --- | :---: | :---: |
-| $calculate: (%amount%/(9+1)*10)%10$ | %amount%=10 | 1
-| $condition: %server_name%=survival, {true}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
-| $condition: %server_name%=lobby, {true}true{false}false$ | %server_name%=lobby2 | false
-| $condition: %server_name%=lobby, {false}false$ | %server_name%=lobby | 
-| $condition: %server_name%=lobby{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
-| $condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
-| $condition: %server_name%=lobby{2}%server_name%=survival, {true}&c&lLobby{true2}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
-***
 ### Custom Command
 To send frequently used commands with placeholders.  
 > Command placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
