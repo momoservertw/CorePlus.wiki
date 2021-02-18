@@ -57,7 +57,7 @@ $condition: ..., {false}value$
 
 | Example | Input | Output |
 | --- | :---: | :---: |
-| $calculate: (%amount%/(9+1)*10)%10$ | %amount%=10 | 1
+| $calculate: (%amount%/(9+1)*10)%10$ | %amount%=11 | 1
 | $condition: %server_name%=survival, {true}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
 | $condition: %server_name%=lobby, {true}true{false}false$ | %server_name%=lobby2 | false
 | $condition: %server_name%=lobby, {false}false$ | %server_name%=lobby | 
