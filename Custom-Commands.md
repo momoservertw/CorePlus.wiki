@@ -17,7 +17,7 @@ Operator command | Executes the player command as operator. It will bypass that 
 Chat | Executes the player | chat: Chat test
 Message | Sends message to player. | message: Message test
 Broadcast | Sends the message to all players. | broadcast: Broadcast message test
-[Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | Sends a title message to the player. Using "/n", or " /n " to separate the title and subtitle. | title: Titile /n Subtitle
+[Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | Sends a title message to the player. Using " /n " to separate the title and subtitle. | title: Titile /n Subtitle
 [Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | Sends a action bar message to the player. | actionbar: Action Bar test
 Print | Sends the message to console. | - "print: Print message test" |  
 [Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | To add text in the "CorePlus/Logs" | log: Log test
@@ -25,30 +25,61 @@ Print | Sends the message to console. | - "print: Print message test" |
 [Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound: Succeed  
 [Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a formatted command to player. | custom: reward, Gold"
 ***
+***
+### Condition
+```
+{condition: ...}
+{condition: ..., true_value}
+{condition: ..., true_value, false_value}
+```
+
+| Example | Input | Output |
+| --- | :---: | :---: |
+| condition: %amount%>=10, command1 | %amount%=100 | command1
+| condition: %server_name%!=lobby, command1{!}command2 | %server_name%=survival | command1
+| condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, command1{!}command2 | %server_name%=lobby=2 | command1
+***
+### Custom Placeholder
+Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...
+```
+{calculate: ...}
+{condition: ..., true_value}
+{condition: ..., true_value, false_value}
+```
+
+| Example | Input | Output |
+| --- | :---: | :---: |
+| {calculate: (%amount%/(9+1)*10)%10} | %amount%=10 | 1
+| {condition: %server_name%=survival, &a&lSurvival, %server_name%} | %server_name%=survival | &a&lSurvival
+| {condition: %server_name%=lobby, true, false} | %server_name%=lobby2 | false
+| {condition: %server_name%=lobby, , false} | %server_name%=lobby | 
+| {condition: %server_name%=lobby{\|}%server_name%=lobby2, true, false} | %server_name%=lobby2 | true
+| {condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, true, false} | %server_name%=lobby2 | true
+
 ### Custom Command
 To send frequently used commands with placeholders.  
-> Special placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
+> Command placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
 ```
-> config.yml
-
-Custom-Commands:
-  Groups:
-    reward: "message: &6&lReward&c✤ &f%cmd_arg1%"
-    awards: "message: &d✧ &f%cmd_arg1% &d✧"
-    cgl: "broadcast: &6Congratulate &e%player% &6use &f%cmd_arg1% &8- &6Get the %cmd_arg2% &7<&f%cmd_arg3%&7>"
-    money: "console: money give %player% %cmd_arg1%"
-```
-```
-> Other plugin's command list.
+> Input: custom command
 
 Commands:
-  - "custom: reward, Diamond"     # message: &6&lReward&c✤ &fDiamond
+  - "custom: Reward - Diamond"
+  - "custom: Cgl - Lottery ticket, Jackpot, $10,000"
+```
+```
+> Process: commands.yml
 
-  - "custom: awards, Normal award"     # message: &d✧ &fNormal award &d✧
-
-  - "custom: cgl, Lottery ticket, Jackpot, $10,000"     broadcast: &6Congratulate &e%player% &6use &fLottery ticket &8- &6Get the Jackpot &7<&f$10,000&7>
-
-  - "custom: money, 1000"     # console: money give %player% 1000
+Custom-Commands:
+  Reward:
+    - "message: &6&lReward&c✤ &f%cmd_arg1%"
+  Cgl:
+    - "broadcast: &6Congratulate &e%player% &6use &f%cmd_arg1% &8- &6Get the %cmd_arg2% &7<&f%cmd_arg3%&7>"
+```
+```
+> Output: normal command
+  
+- "message: &6&lReward&c✤ &fDiamond"
+- "broadcast: &6Congratulate &e%player% &6use &fLottery ticket &8- &6Get the Jackpot &7<&f$10,000&7>"
 ```
 ***
 ### Online Players
@@ -66,6 +97,6 @@ Some features have multiple targets.
 | targets-COMMAND_TYPE | Executes commands for every target players. | - "target-message: Message test" |  
 ***
 ### Multiple Commands
-Executing multiple commands in one line. Just separating the commands with "**;;**".  
-` - "console: say line1;;console: say line2"`
+Executing multiple commands in one line. Just separating the commands with "**{n}**".  
+` - "console: say line1{n}console: say line2"`
 ***
