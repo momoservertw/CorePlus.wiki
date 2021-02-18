@@ -27,6 +27,9 @@ Print | Sends the message to console. | - "print: Print message test" |
 ***
 ***
 ### Condition
+`Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
+`Or: "{|}"`  
+`And: "{&}"`
 ```
 {condition: ...}
 {condition: ..., true_value}
@@ -35,12 +38,14 @@ Print | Sends the message to console. | - "print: Print message test" |
 
 | Example | Input | Output |
 | --- | :---: | :---: |
-| condition: %amount%>=10, command1 | %amount%=100 | command1
+| condition: %amount%>=10, command | %amount%=100 | command
 | condition: %server_name%!=lobby, command1{!}command2 | %server_name%=survival | command1
-| condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, command1{!}command2 | %server_name%=lobby=2 | command1
+| condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, command1{!}command2 | %server_name%=lobby | command1
 ***
 ### Custom Placeholder
-Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...
+`Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
+`Or: "{|}"`  
+`And: "{&}"`
 ```
 {calculate: ...}
 {condition: ..., true_value}
@@ -55,6 +60,7 @@ Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...
 | {condition: %server_name%=lobby, , false} | %server_name%=lobby | 
 | {condition: %server_name%=lobby{\|}%server_name%=lobby2, true, false} | %server_name%=lobby2 | true
 | {condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, true, false} | %server_name%=lobby2 | true
+| {condition: %server_name%=lobby{2}%server_name%=survival, &c&lLobby{2}&a&lSurvival, %server_name%} | %server_name%=survival | &a&lSurvival
 
 ### Custom Command
 To send frequently used commands with placeholders.  
