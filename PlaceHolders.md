@@ -16,7 +16,7 @@ Plugin | Description
 ## Placeholders
 ### Player
 Player | Description | Example
---- | --- | ---
+--- | --- | :---:
 %player% | The player name. | Momocraft
 %player_display_name% | The player display name. | Momo(Momocraft)
 %player_uuid% | The player UUID. | f11915de-e889-3fd8-b79a-71ba4ffe919b
@@ -36,7 +36,7 @@ Player | Description | Example
 ***
 ### Other
 Other | Description | Example
---- | --- | ---
+--- | --- | :---:
 %server_name%| To get name of server. | lobby
 %localtime_time% | To get the local time. | 2020/08/08 12:30:00
 %random_number%NUMBER%| To get a random number.	| 1120
@@ -67,7 +67,7 @@ $condition: ..., {false}value$
 ***
 ### EntityPlus
 EntityPlus | Description | Example
---- | --- | ---
+--- | --- | :---:
 %entity%| To get the type of entity or spawner. | ZOMBIE
 %entity_display_name% | To get the display name of this entity or spawner. | Zombie
 %new_entity% | To get the type of new entity or spawner. | ZOMBIE
@@ -76,7 +76,7 @@ EntityPlus | Description | Example
 ***
 ### PlayerdataPlus
 PlayerdataPlus | Description | Example
---- | --- | ---
+--- | --- | :---:
 %nick%| To get the input nick of player. | Momo
 %color% | To get color code of nick. | a
 ***
