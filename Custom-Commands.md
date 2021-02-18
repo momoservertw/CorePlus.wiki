@@ -25,22 +25,21 @@ Print | Sends the message to console. | - "print: Print message test" |
 [Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound: Succeed  
 [Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a formatted command to player. | custom: reward, Gold"
 ***
-***
 ### Condition
 `Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
 `Or: "{|}"`  
 `And: "{&}"`
 ```
-{condition: ...}
-{condition: ..., true_value}
-{condition: ..., true_value, false_value}
+condition: ..., command
+condition: ...{false}command
+condition: ...{true}command1{false}command1
 ```
 
 | Example | Input | Output |
 | --- | :---: | :---: |
 | condition: %amount%>=10, command | %amount%=100 | command
-| condition: %server_name%!=lobby, command1{!}command2 | %server_name%=survival | command1
-| condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, command1{!}command2 | %server_name%=lobby | command1
+| condition: %server_name%!=lobby, {true}command1{false}command2 | %server_name%=survival | command1
+| condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, {true}command1{false}command2 | %server_name%=lobby | command1
 ***
 ### Custom Placeholder
 `Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
@@ -61,7 +60,7 @@ Print | Sends the message to console. | - "print: Print message test" |
 | {condition: %server_name%=lobby{\|}%server_name%=lobby2, true, false} | %server_name%=lobby2 | true
 | {condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, true, false} | %server_name%=lobby2 | true
 | {condition: %server_name%=lobby{2}%server_name%=survival, &c&lLobby{2}&a&lSurvival, %server_name%} | %server_name%=survival | &a&lSurvival
-
+***
 ### Custom Command
 To send frequently used commands with placeholders.  
 > Command placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
