@@ -33,6 +33,7 @@ Print | Sends the message to console. | - "print: Print message test" |
 `And: "{&}"`
 ```
 condition: ..., command
+condition: ..., command1{false}command2
 condition: ..., {true}command1{false}command2
 condition: ..., {false}command
 ```
@@ -48,20 +49,22 @@ condition: ..., {false}command
 `Or: "{|}"`  
 `And: "{&}"`
 ```
-{calculate: ...}
-{condition: ..., true_value}
-{condition: ..., true_value, false_value}
+$calculate: ...$
+$condition: ..., value$
+$condition: ..., value1{false}value2$
+$condition: ..., {true}value1{false}value2$
+$condition: ..., {false}value$
 ```
 
 | Example | Input | Output |
 | --- | :---: | :---: |
-| {calculate: (%amount%/(9+1)*10)%10} | %amount%=10 | 1
-| {condition: %server_name%=survival, &a&lSurvival, %server_name%} | %server_name%=survival | &a&lSurvival
-| {condition: %server_name%=lobby, true, false} | %server_name%=lobby2 | false
-| {condition: %server_name%=lobby, , false} | %server_name%=lobby | 
-| {condition: %server_name%=lobby{\|}%server_name%=lobby2, true, false} | %server_name%=lobby2 | true
-| {condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, true, false} | %server_name%=lobby2 | true
-| {condition: %server_name%=lobby{2}%server_name%=survival, &c&lLobby{2}&a&lSurvival, %server_name%} | %server_name%=survival | &a&lSurvival
+| $calculate: (%amount%/(9+1)*10)%10$ | %amount%=10 | 1
+| $condition: %server_name%=survival, {true}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
+| $condition: %server_name%=lobby, {true}true{false}false$ | %server_name%=lobby2 | false
+| $condition: %server_name%=lobby, {false}false$ | %server_name%=lobby | 
+| $condition: %server_name%=lobby{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
+| $condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
+| $condition: %server_name%=lobby{2}%server_name%=survival, {true}&c&lLobby{true2}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
 ***
 ### Custom Command
 To send frequently used commands with placeholders.  
