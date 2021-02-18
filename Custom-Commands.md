@@ -31,8 +31,8 @@ Print | Sends the message to console. | - "print: Print message test" |
 `And: "{&}"`
 ```
 condition: ..., command
-condition: ...{false}command
-condition: ...{true}command1{false}command1
+condition: ..., {true}command1{false}command2
+condition: ..., {false}command
 ```
 
 | Example | Input | Output |
