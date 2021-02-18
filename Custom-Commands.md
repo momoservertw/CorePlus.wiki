@@ -12,8 +12,9 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 | :---: | --- | --- |  
 Player command | Executes the player command. | player: msg %player% Player command test
 Console command | Executes the command by server. | console: say Console command test
-BungeeCord command | Executes BungeeCord command. | bungee: alert Bungee command test
 Operator command | Executes the player command as operator. It will bypass that command permission. | op: give %player% stick 
+BungeeCord command | Executes BungeeCord command. | bungee: alert Bungee command test
+Switch server | Sends player to another server. | switch: lobby %player%
 Chat | Executes the player | chat: Chat test
 Message | Sends message to player. | message: Message test
 Broadcast | Sends the message to all players. | broadcast: Broadcast message test
@@ -23,7 +24,8 @@ Print | Sends the message to console. | - "print: Print message test" |
 [Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | To add text in the "CorePlus/Logs" | log: Log test
 [Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | Displays particles. | particle: Barrier
 [Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound: Succeed  
-[Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a formatted command to player. | custom: reward, Gold"
+[Condition](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Condition) | Sends a command by conditions. | condition: %server_name%!=lobby, console: say server_name=lobby
+[Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a formatted command to player. | custom: reward, Gold
 ***
 ### Condition
 `Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
