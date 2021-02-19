@@ -14,10 +14,10 @@ Command | Description | Arguments | Permission
 /crp version | Check the plugin version and updates. | | coreplus.command.version 
 /crp test \<type\> \<group\> | Check the Location or Blocks on your location. |  Type: location, blocks; Group: the group in that type. | coreplus.command.test
 /crp configbuilder \<group\> | Generates the configuration of that group. | Type: Entity, Material, OfflinePlayer-UUID, OfflinePlayer-Name | coreplus.command.configbuilder 
-/crp cmdcustom \<group\> | Executes the [custom command group](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands). | | coreplus.command.cmd
+/crp cmdcustom \[player\] \<group\> | Executes the [custom command group](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands). | | coreplus.command.cmd
 /crp cmd \<command\> | Executes the [custom command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands). | | coreplus.command.cmd
-/crp cmdplayer \<playerName\> \<command\>| Executes [custom command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands) for a player. | | coreplus.command.cmdplayer
-/crp cmdonline \<playerName\> \[expiration\] \<command\> | Executes the [custom command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands) after the player joined the server. | expiration: the expiration time. Set "-1" will not expire until the server restart. | coreplus.command.cmdonline
+/crp cmdplayer \<player\> \<command\>| Executes [custom command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands) for a player. | | coreplus.command.cmdplayer
+/crp cmdonline \<player\> \[expiration\] \<command\> | Executes the [custom command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands) after the player joined the server. | expiration: the expiration time. Set "-1" will not expire until the server restart. | coreplus.command.cmdonline
 ***
 ## Permissions
 Permission node | Description
