@@ -15,9 +15,11 @@ Console command | Executes the command by server. | console: say Console command
 Operator command | Executes the player command as operator. It will bypass that command permission. | op: give %player% stick 
 BungeeCord command | Executes BungeeCord command. | bungee: alert Bungee command test
 Switch server | Sends player to another server. | switch: lobby %player%
+Broadcast | Sends the message to all players. | broadcast: Broadcast message test
+Discord | Sends the message to discord channel. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord: glabal, test
+Discord-Chat | Sends the message to discord channel as player. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord-chat: glabal, test
 Chat | Executes the player | chat: Chat test
 Message | Sends message to player. | message: Message test
-Broadcast | Sends the message to all players. | broadcast: Broadcast message test
 [Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | Sends a title message to the player. Using " /n " to separate the title and subtitle. | title: Titile /n Subtitle
 [Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | Sends a action bar message to the player. | actionbar: Action Bar test
 Print | Sends the message to console. | - "print: Print message test" |  
