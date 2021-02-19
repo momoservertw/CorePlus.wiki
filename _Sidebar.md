@@ -4,8 +4,7 @@
 * **[Installation](https://github.com/momoservertw/CorePlus/wiki/Installation)**
 * **[Dependence​](https://github.com/momoservertw/CorePlus/wiki/Dependence)**
 * **[Configuration](https://github.com/momoservertw/CorePlus/wiki/Configuration)**
-* **[Commands](https://github.com/momoservertw/CorePlus/wiki/Commands)**
-* **[Permissions](https://github.com/momoservertw/CorePlus/wiki/Permissions)**
+* **[Commands & Permissions](https://github.com/momoservertw/CorePlus/wiki/CommCommands-&-Permissionsnds)**
 
 ## **Feature**
 * **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
