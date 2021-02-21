@@ -25,7 +25,8 @@ Message | Sends message to player. | message: Message test
 Print | Sends the message to console. | - "print: Print message test" |  
 [Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | To add text in the "CorePlus/Logs" | log: Log test
 [Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | Displays particles. | particle: Barrier
-[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound: Succeed  
+[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound: ENTITY_PLAYER_LEVELUP, 1, 1
+[Sound Group](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound-custom: Succeed  
 [Condition](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Condition) | Sends a command by conditions. | condition: %server_name%!=lobby, console: say server_name=lobby
 [Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a formatted command to player. | custom: reward, Gold
 ***
