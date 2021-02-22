@@ -30,13 +30,13 @@ Placeholder | Target | Description | Example
 %TARGET_points% | player(offline) | The [points](https://dev.bukkit.org/projects/playerpoints) of player has. | 100
 ***
 ### General
-> If the player is offline, the placeholder of player without "(offline)" will return nothing.  
+> > If the player is offline, the placeholder of player without "(offline)" will return nothing.  
 
 Placeholder | Target | Description | Example
 --- | :---: | --- | :---:
-%TARGET% | player(offline), entity, item, block, item, material | The target name. | Momocraft
-%TARGET_type% | entity, item, block, item, material | The target type. | Momocraft
-%TARGET_type_local% | entity, block, item, material | The the local language of target type. | Momocraft
+%**TARGET**% | player(offline), entity, item, block, item, material | The target name. | Momocraft
+%*TARGET*_type% | entity, item, block, item, material | The target type. | Momocraft
+%`TARGET`_type_local% | entity, block, item, material | The the local language of target type. | Momocraft
 %TARGET_display_name% | player, entity, item | | §c§lZombie King
 %TARGET_has_custom_name% | player, entity, item | | true
 %TARGET_amount% | item | | 64
@@ -48,9 +48,9 @@ Placeholder | Target | Description | Example
 %TARGET_loc_y% | player, entity, block, location | | 80
 %TARGET_loc_z% | player, entity, block, location | | 100
 %TARGET_loc_x_NUMBER% | player, entity, block, location |The coordinate of x and offset value. | 101
-%TARGET_loc_y_NUMBER% | player, entity, block, location |The coordinate of y and offset value. | 81
-%TARGET_loc_z_NUMBER% | player, entity, block, location |The coordinate of z and offset value. | 101
-%TARGET_nearby_players_RADIUS% | player, entity, block, location | | Momocraft, AllBye
+%`TARGET`_loc_y_`NUMBER`% | player, entity, block, location |The coordinate of y and offset value. | 81
+%`TARGET`_loc_z_`NUMBER`% | player, entity, block, location |The coordinate of z and offset value. | 101
+%`Target`_nearby%%`players`%`RADIUS`% | player, entity, block, location | | Momocraft, AllBye
 %TARGET_nearby_name%entities%all%RADIUS% | player, entity, block, location | | Momocraft, §c§lZombie King, CREEPER
 %TARGET_nearby_type%entities%all%RADIUS% | player, entity, block, location | | Momocraft, §c§lZombie King, CREEPER
 %TARGET_nearby_type%blocks%all%RADIUS% | player, entity, block, location | | STONEx2, DIRT
