@@ -17,57 +17,70 @@ Plugin | Description
 [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) | Give and take points from players.
 ***
 ## Placeholders
-### General
+### Player
+> If the player is offline, the placeholder of player without "(offline)" will return nothing.  
 
 Placeholder | Target | Description | Example
 --- | :---: | --- | :---:
-%TARGET% | player(offline), target, entity, item, block | The target name. | Momocraft
-%TARGET_display_name% | player, target, entity, item | | §c§lZombie King
-%TARGET_uuid% | player(offline), target, entity | | f11915de-e889-3fd8-b79a-71ba4ffe919b
-%TARGET_last_login% | player(offline), target  | | f11915de-e889-3fd8-b79a-71ba4ffe919b
-%TARGET_world% | player, target, entity, block, location | | world
-%TARGET_loc% | player, target, entity, block, location | | 100, 80, 100
-%TARGET_loc_x% | player, target, entity, block, location | | 100
-%TARGET_loc_y% | player, target, entity, block, location | | 80
-%TARGET_loc_z% | player, target, entity, block, location | | 100
-%TARGET_loc_x_NUMBER% | player, target, entity, block, location |The coordinate of x and offset value. | 95
-%TARGET_loc_y_NUMBER% | player, target, entity, block, location |The coordinate of y and offset value. | 75
-%TARGET_loc_z_NUMBER% | player, target, entity, block, location |The coordinate of z and offset value. | 105
-%TARGET_boimes% | player, target, entity, block , location | | DESERT
-%TARGET_time% | player, target, entity, block , location | The world time. | 23850
-%TARGET_liquid% | player, target, entity, block, location | The location is in liquid or not. | true
-%TARGET_cave% | player, target, entity, block, location | The location is in cave or not. Searching radius: 3 blocks | true
-%TARGET_residence% | player, target, entity, Block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | spawn
-%TARGET_inventory_SLOT% | player, target, entity, inventory | More information: [Slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | DIAMOND_SWORD
-%TARGET_inventory_SLOT_display_name% | player, target, entity, inventory | More information: [Slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | &e&lExcalibur
-%TARGET_flying% | player, target | true
-%TARGET_sneaking% | player, target | true
-%TARGET_money% | player, target | The money of player has. | 1000
-%TARGET_points% | player, target | The [points](https://dev.bukkit.org/projects/playerpoints) of player has. | 100
+%TARGET_last_login% | player(offline) | Gets the last date and time that this player was witnessed on this server. | 
+%TARGET_has_played% | player(offline) | | false
+%TARGET_flying% | player | | true
+%TARGET_sneaking% | player | | true
+%TARGET_money% | player(offline) | The money of player has. | 1000
+%TARGET_points% | player(offline) | The [points](https://dev.bukkit.org/projects/playerpoints) of player has. | 100
+***
+### General
+> If the player is offline, the placeholder of player without "(offline)" will return nothing.  
 
+Placeholder | Target | Description | Example
+--- | :---: | --- | :---:
+%TARGET% | player(offline), entity, item, block, item, material | The target name. | Momocraft
+%TARGET_type% | entity, item, block, item, material | The target type. | Momocraft
+%TARGET_type_local% | entity, block, item, material | The the local language of target type. | Momocraft
+%TARGET_display_name% | player, entity, item | | §c§lZombie King
+%TARGET_has_custom_name% | player, entity, item | | true
+%TARGET_amount% | item | | 64
+%TARGET_max_stack% | item, material | | 16
+%TARGET_uuid% | player(offline), entity | | f11915de-e889-3fd8-b79a-71ba4ffe919b
+%TARGET_world% | player, entity, block, location | | world
+%TARGET_loc% | player, entity, block, location | | 100, 80, 100
+%TARGET_loc_x% | player, entity, block, location | | 100
+%TARGET_loc_y% | player, entity, block, location | | 80
+%TARGET_loc_z% | player, entity, block, location | | 100
+%TARGET_loc_x_NUMBER% | player, entity, block, location |The coordinate of x and offset value. | 101
+%TARGET_loc_y_NUMBER% | player, entity, block, location |The coordinate of y and offset value. | 81
+%TARGET_loc_z_NUMBER% | player, entity, block, location |The coordinate of z and offset value. | 101
+%TARGET_nearby_players_RADIUS% | player, entity, block, location | | Momocraft, AllBye
+%TARGET_nearby_name%entities%all%RADIUS% | player, entity, block, location | | Momocraft, §c§lZombie King, CREEPER
+%TARGET_nearby_type%entities%all%RADIUS% | player, entity, block, location | | Momocraft, §c§lZombie King, CREEPER
+%TARGET_nearby_type%blocks%all%RADIUS% | player, entity, block, location | | STONEx2, DIRT
+%TARGET_nearby_name%TYPE%GROUP_RADIUS% | player, entity, block, location | The groups from CorePlus/group.yml. | STONEx43, DIRTx5
+%TARGET_nearby_type%TYPE%GROUP_RADIUS% | player, entity, block, location | The groups from CorePlus/group.yml. | STONEx43, DIRTx5
+%TARGET_world_time% | player, entity, block, location | The world time. | 23850
+%TARGET_boimes% | player, entity, block, location | | DESERT
+%TARGET_light% | player, entity, block, location | Mobs spawn: ">8", Crop grow: ">9", Ice melts: ">12". More information: [Light](https://minecraft.gamepedia.com/Light) | 15
+%TARGET_liquid% | player, entity, block, location | The location is in liquid or not. | true
+%TARGET_solid% | player, entity, block, location | The location is in solid or not. | false
+%TARGET_cave% | player, entity, block, location | The location is in cave or not. Searching radius: 3 blocks | true
+%TARGET_residence% | player, entity, block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | spawn
+%TARGET_in_residence% | player, entity, block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | true
+%TARGET_inv_SLOT% | player, entity, block | More information: [Slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | DIAMOND_SWORD
+%TARGET_inv_SLOT_display_name% | player, entity, block | More information: [Slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | &e&lExcalibur
 ***
 ### Other
-Other | Description | Example
+Placeholder | Description | Example
 --- | --- | :---:
-%server_name%| To get name of server. | lobby
+%server_name% | To get name of server. | lobby
 %localtime_time% | To get the local time. | 2020/08/08 12:30:00
-%random_number%NUMBER%| To get a random number.	| 1120
+%random_number%NUMBER% | To get a random number.	| 1120
 %random_player% | To get a random online player. | AllBye
-%random_player_except%player1,player2% | To get a random online player except for the players. | Momocraft
-***
-### Target
-Placeholder | Type | Description | Example
---- | :---: | --- | :---:
-%target_flying% | | true
-%target_sneaking% | | true
-%target_inventory_SLOT% | Player, Inventory, Horse, Llama, etc. | The target's inventory [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | true
-%target_money% |  Player | | 1000
-%target_points% | Player | The [points](https://dev.bukkit.org/projects/playerpoints) of player has. | 100
+%random_player_except%player1,player2% | To get a random online player except for some players. | Momocraft
 ***
 ### Custom
 `Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
-`Or: "{|}"`  
-`And: "{&}"`
+`Condition: "or: {|}", "and: {&}"
+`Space: "{s}"`
+`Empty: "{e}"`
 ```
 $calculate: ...$
 $condition: ..., value$
@@ -87,7 +100,8 @@ $condition: ..., {false}value$
 | $condition: %server_name%=lobby{2}%server_name%=survival, {true}&c&lLobby{true2}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
 ***
 ### EntityPlus
-EntityPlus | Description | Example
+
+Placeholder | Description | Example
 --- | --- | :---:
 %entity%| To get the type of entity or spawner. | ZOMBIE
 %entity_display_name% | To get the display name of this entity or spawner. | Zombie
@@ -96,7 +110,8 @@ EntityPlus | Description | Example
 %targets% | To get the nearby players' names. | Momocraft, AllBye, hunagge0513
 ***
 ### PlayerdataPlus
-PlayerdataPlus | Description | Example
+
+Placeholder| Description | Example
 --- | --- | :---:
 %nick%| To get the input nick of player. | Momo
 %color% | To get color code of nick. | a
