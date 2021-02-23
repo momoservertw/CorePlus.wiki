@@ -1,6 +1,6 @@
 Grouping type of entity, material, MythicMobs...
-> You can generate some groups by command: /crp configbuilder \<group>  
-> More information: [Commands & Permissions](https://github.com/momoservertw/CorePlus/wiki/Commands-&-Permissions)
+> You can generate some groups by command: [/crp configbuilder \<group> ](https://github.com/momoservertw/CorePlus/wiki/Commands-&-Permissions)  
+> Support [placeholders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)
 ***
 **Index:**  
 - [Materials](#Materials)
@@ -8,7 +8,8 @@ Grouping type of entity, material, MythicMobs...
 - [MythicMobs](#MythicMobs)
 ***
 ## Materials
-More information: [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+Group information: [Block Data](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/BlockData.html)
+Type information: [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 ```
 Materials:
   ItemMachines:
@@ -23,7 +24,8 @@ Materials:
 ```
 ***
 ## Entities
-More information: [Entities](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
+Group information: [Entity](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/package-summary.html)
+Type information: [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
 ```
 Entities:
   NormalMobs:
