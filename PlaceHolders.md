@@ -7,7 +7,8 @@
   - [Custom](#Custom)
   - [EntityPlus](#EntityPlus)
   - [PlayerdataPlus](#PlayerdataPlus)
-- [Prompt](#Prompt)
+  - [RegionPlus](#RegionPlus)
+- [Help](#Help)
   - [Slot](#Slot)
 ***
 ## Support plugins
@@ -65,10 +66,7 @@ Placeholder | Target | Description | Example
 %*TARGET*\_inv_name%*SLOT*% | player, entity, block | More information: [Slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | &e&lExcalibur
 ***
 ### New Target
-`Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
-`Condition: "or: {|}", "and: {&}"
-`Space: "{s}"`
-`Empty: "{e}"`
+
 ***
 ### Other
 Placeholder | Description | Example
@@ -87,24 +85,24 @@ Placeholder | Description | Example
 
 Placeholder | Description | Input | Output
 --- | :---: | --- | :---:
-%string.replace%*VALUE*%*OLDCHAR*%*NEWCHAR*% | Returns a new string resulting from replacing all occurrences of oldChar in this string with newChar. | %string.replace%Momocraft%craft%{e}% | Momo
-%string.endsWith%*VALUE*%*SUFFIX*% | Tests if this string ends with the specified suffix. | $string.endsWith: {v}Momocraft{1}craft$ | true
-%string.endsWith%VALUE%SUFFIX% | Tests if this string ends with the specified suffix. | $string.endsWith: {v}Momocraft{1}craft$ | true
-%string.startsWith%VALUE%prefix% | Tests if this string starts with the specified prefix. | $string.endsWith: {v}Momocraft{1}momo$ | false
-%string.startsWith%VALUE%prefix%offset% | Tests if the substring of this string beginning at the specified index starts with the specified prefix. | $string.startsWith%Momocraft%omo%1% | true
-%string.matches%VALUE%regex% | Tells whether or not this string matches the given regular expression. | $string.matches: Momocraft{1}[a-zA-Z]+$ | true
-%string.toLowerCase%VALUE% | Converts all of the characters in this String to lower case using the rules of the given Locale. | $string.toLowerCase: Momocraft$ | MOMOCRAFT
-%string.toUpperCase%VALUE% | Converts all of the characters in this String to upper case using the rules of the given Locale. | $string.toLowerCase: Momocraft$ | momocraft
-%string.lengt%VALUE% | Returns the length of this string. | $string.length: Momocraft$ | 9
-%string.indexO%VALUE%ch% | Returns the index within this string of the first occurrence of the specified substring. | $string.indexOf: Momocraft{1}M$ | 0
-%string.lastIndexOf%VALUE%ch% | Returns the index within this string of the last occurrence of the specified character. | %string.lastIndexOf%Momocraft%t% | 8
-%string.equalsIgnoreCase%VALUE{1}anotherString$ | Compares this String to another String, ignoring case considerations. | %string.equalsIgnoreCase%Momocraft%momocraft% | true
-%string.contains%VALUE%s% | Returns true if and only if this string contains the specified sequence of char values. | $string.contains: Momocraft%craf$ | true
-%string.charAt%VALUE%index% | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | $string.charAt: Momocraft{1}m$ | 3
-%string.substring%VALUE%beginIndex% | Returns a new string that is a substring of this string. | $string.substring: Momocraft{1}4$ | craft
-%string.substring%VALUE%beginIndex%endIndex% | Returns a new string that is a substring of this string. | $string.substring%Momocraft%5%%string.length%Momocraft$% | craft
-%string.split%VALUE%regex% | Splits this string around matches of the given regular expression. | $string.split: 1+2+3{1}+$ | 123
-%string.split%VALUE%regex%limit% | Splits this string around matches of the given regular expression. | $string.split: 1+2+3{1}+{2}2$ | 12
+%str.replace%*VALUE*%*OLDCHAR*%*NEWCHAR*% | Returns a new string resulting from replacing all occurrences of oldChar in this string with newChar. | %str.replace%Momocraft%craft%{e}% | Momo
+%str.endsWith%*VALUE*%*SUFFIX*% | Tests if this string ends with the specified suffix. | %str.endsWith%Momocraft%craft% | true
+%str.endsWith%VALUE%SUFFIX% | Tests if this string ends with the specified suffix. | %str.endsWith%Momocraft%craft% | true
+%str.startsWith%VALUE%prefix% | Tests if this string starts with the specified prefix. | %str.endsWith%Momocraft%momo% | false
+%str.startsWith%VALUE%prefix%offset% | Tests if the substring of this string beginning at the specified index starts with the specified prefix. | %str.startsWith%Momocraft%omo%1% | true
+%str.matches%VALUE%regex% | Tells whether or not this string matches the given regular expression. | %str.matches%Momocraft%[a-zA-Z]+% | true
+%str.toLowerCase%VALUE% | Converts all of the characters in this String to lower case using the rules of the given Locale. | %str.toLowerCase%Momocraft% | MOMOCRAFT
+%str.toUpperCase%VALUE% | Converts all of the characters in this String to upper case using the rules of the given Locale. | %str.toLowerCase%Momocraft% | momocraft
+%str.lengt%VALUE% | Returns the length of this string. | $string.length: Momocraft$ | 9
+%str.indexO%VALUE%ch% | Returns the index within this string of the first occurrence of the specified substring. | %str.indexOf%Momocraft%M% | 0
+%str.lastIndexOf%VALUE%ch% | Returns the index within this string of the last occurrence of the specified character. | %str.lastIndexOf%Momocraft%t% | 8
+%str.equalsIgnoreCase%VALUE{1}anotherString$ | Compares this String to another String, ignoring case considerations. | %str.equalsIgnoreCase%Momocraft%momocraft% | true
+%str.contains%VALUE%s% | Returns true if and only if this string contains the specified sequence of char values. | %str.contains%Momocraft%craf% | true
+%str.charAt%VALUE%index% | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | %str.charAt%Momocraft%m% | 3
+%str.substring%VALUE%beginIndex% | Returns a new string that is a substring of this string. | %string.substring%Momocraft%4% | craft
+%str.substring%VALUE%beginIndex%endIndex% | Returns a new string that is a substring of this string. | %str.substring%Momocraft%5%%string.length%Momocraft% | craft
+%str.split%VALUE%regex% | Splits this string around matches of the given regular expression. | %str.split%1+2+3{1}+% | 123
+%str.split%VALUE%regex%limit% | Splits this string around matches of the given regular expression. | %str.split%1+2+3%+%2% | 12
 
 #### JavaScript
 
@@ -114,6 +112,8 @@ Placeholder | Description | Example | Input | Output
 %js%SCRIPT% | Execution script. | %js%"var input='%VALUE%';" + "var output ='' ;" + "for (i = 0; i <= input.length; i++) { " + " output = input.charAt(i) + output" + "}"% | %VALUE%=abcdefg | gfedcba
 
 #### Condition
+`Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
+`Condition: "or: {|}", "and: {&}"
 
 Placeholder | Description
 --- | :---:
@@ -144,7 +144,19 @@ Placeholder| Description | Example
 %nick%| To get the input nick of player. | Momo
 %color% | To get color code of nick. | a
 ***
-## Prompt
+### RegionPlus
+
+Points | Description | Example
+--- | --- | :---:
+%points_balance% | The residence points. | 7000
+%points_limit% | The limit of residence points. | 10000
+%points_used% | The number of used residence points | 3000
+%points_group% | The group or group of residence points | VIP
+%points_level% | The group or group of residence points | LV.10
+%points_size% | The select residence size. | 125
+%points_format% | The residence points' display name. Can be translate in CorePlus/config.yml. | points
+***
+## Help
 ### Slot  
 
 Slot type | Description | Values  
