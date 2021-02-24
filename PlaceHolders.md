@@ -104,12 +104,14 @@ Placeholder | Description | Input | Output
 %str.split%VALUE%REGEX% | Splits this string around matches of the given regular expression. | %str.split%1+2+3{1}+% | 123
 %str.split%VALUE%REGEX%LIMIT% | Splits this string around matches of the given regular expression. | %str.split%1+2+3%+%2% | 12
 
+
 #### JavaScript
 
 Placeholder | Description | Example | Input | Output
 --- | :---: | --- | :---: | :---:
-%js%FORMULA% | Calculation formula. | %js%(%AMOUNT%/(9+1)*10)%10% | %AMOUNT%=11 | 1
-%js%SCRIPT% | Execution script. | %js%"var input='%VALUE%';" + "var output ='' ;" + "for (i = 0; i <= input.length; i++) { " + " output = input.charAt(i) + output" + "}"% | %VALUE%=abcdefg | gfedcba
+\<js\>FORMULA\</js\> | Calculation formula. | \<js\>(%AMOUNT%/(9+1)*10)%10\</js\> | %AMOUNT%=11 | 1
+\<js\>SCRIPT\<var\>VAR\</js\> | Execution script. | \<js\>var input='%VALUE%';" + "var output ='' ;" + "for (i = 0; i <= input.length; i++) { " + " output = input.charAt(i) + output" + "}\<var\>output\</js\> | %VALUE%=abcdefg | gfedcba
+\<js\>SCRIPT\<var\>VAR1, VAR2\</js\> | Execution script. | \<js\>var input='%VALUE%';" + "var output ='' ;" + "for (i = 0; i <= input.length; i++) { " + " output = input.charAt(i) + output" + "}\<var\>input, output\</js\> | %VALUE%=abcdefg | abcdefg, gfedcba
 
 #### Condition
 `Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
