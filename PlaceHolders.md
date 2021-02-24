@@ -77,51 +77,58 @@ Placeholder | Description | Example
 %localtime_time% | To get the local time. | 2020/08/08 12:30:00
 %random_number%*NUMBER*% | To get a random number.	| 1120
 %random_player% | To get a random online player. | AllBye
-%random_player_except%**PLAYER1,PLAYER2**% | To get a random online player except for some players. | Momocraft
+%random_player_except%*PLAYER1,PLAYER2*% | To get a random online player except for some players. | Momocraft
 ***
 ### Custom
-`Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
-`Condition: "or: {|}", "and: {&}"
-`Space: "{s}"`
-`Empty: "{e}"`
+`Space: "{s}"`  
+`Empty: "{e}"`  
 
+#### String
 
 Placeholder | Description | Input | Output
 --- | :---: | --- | :---:
-$string.replace: value, {1}oldChar, {2}newChar$ | Returns a new string resulting from replacing all occurrences of oldChar in this string with newChar. | $string.replace: Momocraft{1}craft{2}{e}$ | Momo
-$string.endsWith: value, suffix$ | Tests if this string ends with the specified suffix. | $string.endsWith: Momocraft, craft$ | true
-$string.endsWith: value, suffix$ | Tests if this string ends with the specified suffix. | $string.endsWith: Momocraft, craft$ | true
-$string.startsWith: value, prefix$ | Tests if this string starts with the specified prefix. | $string.endsWith: Momocraft, momo$ | false
-$string.startsWith: value, {1}prefix{2}offset$ | Tests if the substring of this string beginning at the specified index starts with the specified prefix. | $string.startsWith: Momocraft, {1}omo{2}1$ | true
-$string.matches: value, regex$ | Tells whether or not this string matches the given regular expression. | $string.matches: Momocraft, [a-zA-Z]+$ | true
-$string.toLowerCase: value$ | Converts all of the characters in this String to lower case using the rules of the given Locale. | $string.toLowerCase: Momocraft$ | MOMOCRAFT
-$string.toUpperCase: value$ | Converts all of the characters in this String to upper case using the rules of the given Locale. | $string.toLowerCase: Momocraft$ | momocraft
-$string.length: value$ | Returns the length of this string. | $string.length: Momocraft$ | 9
-$string.indexOf: value, ch$ | Returns the index within this string of the first occurrence of the specified substring. | $string.indexOf: Momocraft, M$ | 0
-$string.lastIndexOf: value, ch$ | Returns the index within this string of the last occurrence of the specified character. | $string.lastIndexOf: Momocraft, t$ | 8
-$string.equalsIgnoreCase: value, anotherString$ | Compares this String to another String, ignoring case considerations. | $string.equalsIgnoreCase: Momocraft, momocraft$ | true
-$string.contains: value, s$ | Returns true if and only if this string contains the specified sequence of char values. | $string.contains: Momocraft, craf$ | true
-$string.charAt: value, index$ | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | $string.charAt: Momocraft, m$ | 3
-$string.substring: value, beginIndex$ | Returns a new string that is a substring of this string. | $string.substring: Momocraft, 4$ | craft
-$string.substring: value{1}beginIndex{2}endIndex$ | Returns a new string that is a substring of this string. | $string.substring: Momocraft{1}5{2}$string.length: Momocraft$$ | craft
-$string.split: value, regex$ | Splits this string around matches of the given regular expression. | $string.split: Momocraft, AllBye, huangge0513{} ,$ |
-$string.split: value, regex, limit$ | Splits this string around matches of the given regular expression. | |
-$calculate: ...$ | 
-$condition: ..., value$ | 
-$condition: ..., value1{false}value2$ | 
-$condition: ..., {true}value1{false}value2$ | 
-$condition: ..., {false}value$ | 
+%string.replace%*VALUE*%*OLDCHAR*%*NEWCHAR*% | Returns a new string resulting from replacing all occurrences of oldChar in this string with newChar. | %string.replace%Momocraft%craft%{e}% | Momo
+%string.endsWith%*VALUE*%*SUFFIX*% | Tests if this string ends with the specified suffix. | $string.endsWith: {v}Momocraft{1}craft$ | true
+%string.endsWith%VALUE%SUFFIX% | Tests if this string ends with the specified suffix. | $string.endsWith: {v}Momocraft{1}craft$ | true
+%string.startsWith%VALUE%prefix% | Tests if this string starts with the specified prefix. | $string.endsWith: {v}Momocraft{1}momo$ | false
+%string.startsWith%VALUE%prefix%offset% | Tests if the substring of this string beginning at the specified index starts with the specified prefix. | $string.startsWith%Momocraft%omo%1% | true
+%string.matches%VALUE%regex% | Tells whether or not this string matches the given regular expression. | $string.matches: Momocraft{1}[a-zA-Z]+$ | true
+%string.toLowerCase%VALUE% | Converts all of the characters in this String to lower case using the rules of the given Locale. | $string.toLowerCase: Momocraft$ | MOMOCRAFT
+%string.toUpperCase%VALUE% | Converts all of the characters in this String to upper case using the rules of the given Locale. | $string.toLowerCase: Momocraft$ | momocraft
+%string.lengt%VALUE% | Returns the length of this string. | $string.length: Momocraft$ | 9
+%string.indexO%VALUE%ch% | Returns the index within this string of the first occurrence of the specified substring. | $string.indexOf: Momocraft{1}M$ | 0
+%string.lastIndexOf%VALUE%ch% | Returns the index within this string of the last occurrence of the specified character. | %string.lastIndexOf%Momocraft%t% | 8
+%string.equalsIgnoreCase%VALUE{1}anotherString$ | Compares this String to another String, ignoring case considerations. | %string.equalsIgnoreCase%Momocraft%momocraft% | true
+%string.contains%VALUE%s% | Returns true if and only if this string contains the specified sequence of char values. | $string.contains: Momocraft%craf$ | true
+%string.charAt%VALUE%index% | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | $string.charAt: Momocraft{1}m$ | 3
+%string.substring%VALUE%beginIndex% | Returns a new string that is a substring of this string. | $string.substring: Momocraft{1}4$ | craft
+%string.substring%VALUE%beginIndex%endIndex% | Returns a new string that is a substring of this string. | $string.substring%Momocraft%5%%string.length%Momocraft$% | craft
+%string.split%VALUE%regex% | Splits this string around matches of the given regular expression. | $string.split: 1+2+3{1}+$ | 123
+%string.split%VALUE%regex%limit% | Splits this string around matches of the given regular expression. | $string.split: 1+2+3{1}+{2}2$ | 12
 
+#### JavaScript
+
+Placeholder | Description | Example | Input | Output
+--- | :---: | --- | :---: | :---:
+%js%FORMULA% | Calculation formula. | %js%(%AMOUNT%/(9+1)*10)%10% | %AMOUNT%=11 | 1
+%js%SCRIPT% | Execution script. | %js%"var input='%VALUE%';" + "var output ='' ;" + "for (i = 0; i <= input.length; i++) { " + " output = input.charAt(i) + output" + "}"% | %VALUE%=abcdefg | gfedcba
+
+#### Condition
+
+Placeholder | Description
+--- | :---:
+%if%...%trueValue% | The placeholder will be "trueValue" if the condition "..." is true.
+%if%...%trueValue%falseValue% | The placeholder will be "trueValue" if the condition "..." is true. Otherwise, it will be "falseValue".
+%if%...%{e}%falseValue% | The placeholder will be "faluseValue" if the condition "..." is false.
 
 | Example | Input | Output |
 | --- | :---: | :---: |
-| $calculate: (%amount%/(9+1)*10)%10$ | %amount%=11 | 1
-| $condition: %server_name%=survival, {true}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
-| $condition: %server_name%=lobby, {true}true{false}false$ | %server_name%=lobby2 | false
-| $condition: %server_name%=lobby, {false}false$ | %server_name%=lobby | 
-| $condition: %server_name%=lobby{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
-| $condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
-| $condition: %server_name%=lobby{2}%server_name%=survival, {true}&c&lLobby{true2}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
+| %if%%server_name%=survival%&a&lSurvival%%server_name%% | %server_name%=survival | &a&lSurvival
+| %if%%server_name%=lobby, {true}true{false}false$ | %server_name%=lobby2 | false
+| %if%%server_name%=lobby, {false}false$ | %server_name%=lobby | 
+| %if%%server_name%=lobby{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
+| %if%%server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
+| %if%%server_name%=lobby{2}%server_name%=survival, {true}&c&lLobby{true2}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
 ***
 ### EntityPlus
 
