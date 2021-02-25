@@ -35,8 +35,8 @@ Placeholder | Target | Description | Example
 
 Placeholder | Target | Description | Example
 --- | :---: | --- | :---:
-%*TARGET*% | player(offline), entity, item, block, item, material | The target name. | Momocraft
-%*TARGET*_type% | entity, item, block, item, material | The target type. | Momocraft
+%*TARGET*% | player(offline), entity, block, item, material | The target name. | Momocraft
+%*TARGET*_type% | entity, block, item, material | The target type. | Momocraft
 %*TARGET*_type_local% | entity, block, item, material | The the local language of target type. | Momocraft
 %*TARGET*_display_name% | player, entity, item | | §c§lZombie King
 %*TARGET*_has_custom_name% | player, entity, item | | true
@@ -62,8 +62,21 @@ Placeholder | Target | Description | Example
 %*TARGET*_cave% | player, entity, block, location | The location is in cave or not. Searching radius: 3 blocks | true
 %*TARGET*_residence% | player, entity, block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | spawn
 %*TARGET*_in_residence% | player, entity, block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | true
-%*TARGET*_inv%*SLOT*% | player, entity, block | More information: [Slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | DIAMOND_SWORD
-%*TARGET*\_inv_name%*SLOT*% | player, entity, block | More information: [Slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | &e&lExcalibur
+%*TARGET*_is_usable% | block, item, material | If the material is door, button, crafing_table, etc. | true
+%*TARGET*_is_container% | block, item, material | If the material is chest, shulker_box, hopper, etc. | true
+%*TARGET*_is_itemjoin% | block, item | If the item is [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12661/)'s custom item. | true
+%*TARGET*_itemjoin_node% | block, item | Gets the itemjoin node. | menu
+%*TARGET*_is_menu% | block, item | If the item is server menu. Needs to setup in CorePlus/config.yml | true
+%*TARGET*_skull_textures% | block, item | Gets the item's skull textures. | TEXTURES_VALUE
+%*TARGET*_inv_type%*SLOT*% | player, entity, block | The item type in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | DIAMOND_SWORD
+%*TARGET*_inv_name%*SLOT*% | player, entity, block | The item name in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | &e&lExcalibur
+%*TARGET*_is_usable%*SLOT*% | block, item, material | If the material in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot) is door, button, crafing_table, etc. | true
+%*TARGET*_is_container%*SLOT*% | block, item, material | If the material in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot) is chest, shulker_box, hopper, etc. | true
+%*TARGET*_is_itemjoin%*SLOT*% | block, item | If the item in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot) is [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12661/)'s custom item. | true
+%*TARGET*_itemjoin_node%*SLOT*% | block, item | Gets the itemjoin node in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | menu
+%*TARGET*_is_menu%*SLOT*% | block, item | If the item in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot) is server menu. Needs to setup in CorePlus/config.yml | true
+%*TARGET*_skull_textures%*SLOT*% | block, item | Gets the item's skull textures in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | TEXTURES_VALUE
+
 ***
 ### New Target
 
