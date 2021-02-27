@@ -8,7 +8,7 @@ Grouping type of entity, material, MythicMobs...
 - [MythicMobs](#MythicMobs)
 ***
 ## Materials
-Group information: [Block Data](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/BlockData.html)
+Group information: [BlockData Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/type/package-summary.html)、[BlockData](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/package-summary.html)  
 Type information: [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 ```
 Materials:
@@ -24,7 +24,7 @@ Materials:
 ```
 ***
 ## Entities
-Group information: [Entity](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/package-summary.html)
+Group information: [Entity](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/package-summary.html)  
 Type information: [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
 ```
 Entities:
