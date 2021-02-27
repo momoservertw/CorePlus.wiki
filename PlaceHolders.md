@@ -84,7 +84,6 @@ Placeholder | Target | Description | Example
 ### Other
 Placeholder | Description | Example
 --- | --- | :---:
-%server_name% | To get name of server. | lobby
 %localtime_time% | To get the local time. | 2020/08/08 12:30:00
 %random_number%*NUMBER*% | To get a random number.	| 1120
 %random_player% | To get a random online player. | AllBye
