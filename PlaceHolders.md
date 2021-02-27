@@ -86,6 +86,7 @@ Placeholder | Description | Example
 --- | --- | :---:
 %localtime_time% | To get the local time. | 2020/08/08 12:30:00
 %random_number%*NUMBER*% | To get a random number.	| 1120
+%random_list%*STRING1,STRING2*% | To get a random online player except for some players. | Momocraft
 %random_player% | To get a random online player. | AllBye
 %random_player_except%*PLAYER1,PLAYER2*% | To get a random online player except for some players. | Momocraft
 ***
