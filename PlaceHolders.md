@@ -55,7 +55,7 @@ Placeholder | Target | Description | Example
 %*TARGET*_nearby_players_display_name%*RADIUS*% | player, entity, block, location | | Momocraft, AllBye
 %*TARGET*_nearby%*TYPE*%*name/type*%*GROUP*%*RADIUS*% | player, entity, block, location | Getting the nearby targets' name or type. TYPE: "entities, materials", "mythicmobs". GROUP: Custom group in CorePlus/groups.yml. More information: [group.yml](https://github.com/momoservertw/CorePlus/wiki/groups.yml) | Momocraft, §c§lZombie King, CREEPER
 %*TARGET*_world_time% | player, entity, block, location | The world time. | 23850
-%*TARGET*_biome% | player, entity, block, location | | DESERT
+%*TARGET*_boimes% | player, entity, block, location | | DESERT
 %*TARGET*_light% | player, entity, block, location | Mobs spawn: ">8", Crop grow: ">9", Ice melts: ">12". More information: [Light](https://minecraft.gamepedia.com/Light) | 15
 %*TARGET*_liquid% | player, entity, block, location | The location is in liquid or not. | true
 %*TARGET*_solid% | player, entity, block, location | The location is in solid or not. | false
