@@ -98,24 +98,24 @@ Placeholder | Description | Example
 
 Placeholder | Description | Input | Output
 --- | :---: | --- | :---:
-%str.replace%*VALUE*%*OLDCHAR*%*NEWCHAR*% | Returns a new string resulting from replacing all occurrences of oldChar in this string with newChar. | %str.replace%Momocraft%craft%{e}% | Momo
-%str.endsWith%*VALUE*%*SUFFIX*% | Tests if this string ends with the specified suffix. | %str.endsWith%Momocraft%craft% | true
-%str.endsWith%VALUE%SUFFIX% | Tests if this string ends with the specified suffix. | %str.endsWith%Momocraft%craft% | true
-%str.startsWith%VALUE%PREFIX% | Tests if this string starts with the specified prefix. | %str.endsWith%Momocraft%momo% | false
-%str.startsWith%VALUE%PREFIX%OFFSET% | Tests if the substring of this string beginning at the specified index starts with the specified prefix. | %str.startsWith%Momocraft%omo%1% | true
-%str.matches%VALUE%REGEX% | Tells whether or not this string matches the given regular expression. | %str.matches%Momocraft%[a-zA-Z]+% | true
-%str.toLowerCase%VALUE% | Converts all of the characters in this String to lower case using the rules of the given Locale. | %str.toLowerCase%Momocraft% | MOMOCRAFT
-%str.toUpperCase%VALUE% | Converts all of the characters in this String to upper case using the rules of the given Locale. | %str.toLowerCase%Momocraft% | momocraft
-%str.lengt%VALUE% | Returns the length of this string. | $string.length: Momocraft$ | 9
-%str.indexO%VALUE%CHAR% | Returns the index within this string of the first occurrence of the specified substring. | %str.indexOf%Momocraft%M% | 0
-%str.lastIndexOf%VALUE%CHAR% | Returns the index within this string of the last occurrence of the specified character. | %str.lastIndexOf%Momocraft%t% | 8
-%str.equalsIgnoreCase%VALUE%anotherString$ | Compares this String to another String, ignoring case considerations. | %str.equalsIgnoreCase%Momocraft%momocraft% | true
-%str.contains%VALUE%STRING% | Returns true if and only if this string contains the specified sequence of char values. | %str.contains%Momocraft%craf% | true
-%str.charAt%VALUE%INDEX% | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | %str.charAt%Momocraft%m% | 3
-%str.substring%VALUE%beginIndex% | Returns a new string that is a substring of this string. | %string.substring%Momocraft%4% | craft
-%str.substring%VALUE%beginIndex%endIndex% | Returns a new string that is a substring of this string. | %str.substring%Momocraft%5%%string.length%Momocraft% | craft
-%str.split%VALUE%REGEX% | Splits this string around matches of the given regular expression. | %str.split%1+2+3{1}+% | 123
-%str.split%VALUE%REGEX%LIMIT% | Splits this string around matches of the given regular expression. | %str.split%1+2+3%+%2% | 12
+%str_replace%*VALUE*%*OLDCHAR*%*NEWCHAR*% | Returns a new string resulting from replacing all occurrences of oldChar in this string with newChar. | %str_replace%Momocraft%craft%{e}% | Momo
+%str_endsWith%*VALUE*%*SUFFIX*% | Tests if this string ends with the specified suffix. | %str_endsWith%Momocraft%craft% | true
+%str_endsWith%VALUE%SUFFIX% | Tests if this string ends with the specified suffix. | %str_endsWith%Momocraft%craft% | true
+%str_startsWith%VALUE%PREFIX% | Tests if this string starts with the specified prefix. | %str_endsWith%Momocraft%momo% | false
+%str_startsWith%VALUE%PREFIX%OFFSET% | Tests if the substring of this string beginning at the specified index starts with the specified prefix. | %str_startsWith%Momocraft%omo%1% | true
+%str_matches%VALUE%REGEX% | Tells whether or not this string matches the given regular expression. | %str_matches%Momocraft%[a-zA-Z]+% | true
+%str_toLowerCase%VALUE% | Converts all of the characters in this String to lower case using the rules of the given Locale. | %str_toLowerCase%Momocraft% | MOMOCRAFT
+%str.toUpperCase%VALUE% | Converts all of the characters in this String to upper case using the rules of the given Locale. | %str_toLowerCase%Momocraft% | momocraft
+%str_lengt%VALUE% | Returns the length of this string. | $string.length: Momocraft$ | 9
+%str_indexO%VALUE%CHAR% | Returns the index within this string of the first occurrence of the specified substring. | %str_indexOf%Momocraft%M% | 0
+%str_lastIndexOf%VALUE%CHAR% | Returns the index within this string of the last occurrence of the specified character. | %str_lastIndexOf%Momocraft%t% | 8
+%str_equalsIgnoreCase%VALUE%anotherString$ | Compares this String to another String, ignoring case considerations. | %str_equalsIgnoreCase%Momocraft%momocraft% | true
+%str_contains%VALUE%STRING% | Returns true if and only if this string contains the specified sequence of char values. | %str_contains%Momocraft%craf% | true
+%str_charAt%VALUE%INDEX% | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | %str_charAt%Momocraft%m% | 3
+%str_substring%VALUE%beginIndex% | Returns a new string that is a substring of this string. | %string_substring%Momocraft%4% | craft
+%str_substring%VALUE%beginIndex%endIndex% | Returns a new string that is a substring of this string. | %str_substring%Momocraft%5%%string.length%Momocraft% | craft
+%str_split%VALUE%REGEX% | Splits this string around matches of the given regular expression. | %str_split%1+2+3{1}+% | 123
+%str_split%VALUE%REGEX%LIMIT% | Splits this string around matches of the given regular expression. | %str_split%1+2+3%+%2% | 12
 
 
 #### JavaScript
