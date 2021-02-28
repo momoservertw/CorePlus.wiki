@@ -106,9 +106,10 @@ Placeholder | Description | Input | Output
 %str_matches%VALUE%REGEX% | Tells whether or not this string matches the given [regular expression](https://zh.wikipedia.org/wiki/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F). | %str_matches%Momocraft%[a-zA-Z]+% | true
 %str_toLowerCase%VALUE% | Converts all of the characters in this String to lower case using the rules of the given Locale. | %str_toLowerCase%Momocraft% | MOMOCRAFT
 %str.toUpperCase%VALUE% | Converts all of the characters in this String to upper case using the rules of the given Locale. | %str_toLowerCase%Momocraft% | momocraft
-%str_lenght%VALUE% | Returns the length of this string. | %string_length%Momocraft% | 9
+%str_length%VALUE% | Returns the length of this string. | %string_length%Momocraft% | 9
 %str_indexO%VALUE%CHAR% | Returns the index within this string of the first occurrence of the specified substring. | %str_indexOf%Momocraft%M% | 0
 %str_lastIndexOf%VALUE%CHAR% | Returns the index within this string of the last occurrence of the specified character. | %str_lastIndexOf%Momocraft%t% | 8
+%str_equals%VALUE%anotherString% | Compares this String to another String, ignoring case considerations. | 
 %str_equalsIgnoreCase%VALUE%anotherString% | Compares this String to another String, ignoring case considerations. | %str_equalsIgnoreCase%Momocraft%momocraft% | true
 %str_contains%VALUE%STRING% | Returns true if and only if this string contains the specified sequence of char values. | %str_contains%Momocraft%craf% | true
 %str_charAt%VALUE%INDEX% | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | %str_charAt%Momocraft%m% | 3
@@ -128,22 +129,44 @@ Placeholder | Description | Example | Input | Output
 
 #### Condition
 `Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
-`Condition: "or: {|}", "and: {&}"
+`Condition: "or: <or>", "and: <and>"
 
 Placeholder | Description
 --- | :---:
-%if%...%trueValue% | The placeholder will be "trueValue" if the condition "..." is true.
-%if%...%trueValue%falseValue% | The placeholder will be "trueValue" if the condition "..." is true. Otherwise, it will be "falseValue".
-%if%...%{e}%falseValue% | The placeholder will be "faluseValue" if the condition "..." is false.
+<if>value1...value2</if> | The placeholder will be "true" if the condition is match.
+<if>value1...value2<and>value3...value4</if> | The placeholder will be "trueValue" if the condition "..." is true.
+<if>value1...value2<and>value3...value4<or>value5...value6</if> | The placeholder will be "trueValue" if the condition "..." is true.
 
 | Example | Input | Output |
 | --- | :---: | :---: |
-| %if%%server_name%=survival%&a&lSurvival%%server_name%% | %server_name%=survival | &a&lSurvival
-| %if%%server_name%=lobby, {true}true{false}false$ | %server_name%=lobby2 | false
-| %if%%server_name%=lobby, {false}false$ | %server_name%=lobby | 
-| %if%%server_name%=lobby{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
-| %if%%server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, {true}true{false}false$ | %server_name%=lobby2 | true
-| %if%%server_name%=lobby{2}%server_name%=survival, {true}&c&lLobby{true2}&a&lSurvival{false}%server_name%$ | %server_name%=survival | &a&lSurvival
+| <if>%server_name%=lobby</if> | %server_name%=lobby | true
+| <if>%server_name%=lobby<and>%random_number%2%=1</if> | %server_name%=lobby, %random_number%2%=2  | false
+| <if>%server_name%=lobby<and>%random_number%2%=1<or>%server_name%=lobby2</if> | %server_name%=lobby2 | false
+
+#### Action
+If the conditions are matched, executing the action.
+> The condition is the same format without "<if>" and "</if>".
+
+Placeholder | Description
+--- | :---:
+<action>*CONDITION*<true>*ACTION*</action> | 
+<action>*CONDITION*<true>*ACTION*<false>*ACTION2*</action> | 
+<action>*CONDITION*<false>*ACTION*</action> | 
+<action>*CONDITION*<true>*ACTION*<elseif>CONDITION2<true>*ACTION2*<else>*ACTION*</action> | 
+
+Placeholder | Description
+--- | :---:
+<action>*CONDITION*<true>*ACTION*</action> | 
+<action>*CONDITION*<true>*ACTION*<false>*ACTION2*</action> | 
+<action>*CONDITION*<false>*ACTION*</action> | 
+<action>*CONDITION*<true>*ACTION*<elseif>CONDITION2<true>*ACTION2*<else>*ACTION*</action> | 
+
+| Example | Input | Output |
+| --- | :---: | :---: |
+| <action>%server_name%=survival<true>&a&lSurvival</action> | %server_name%=survival | &a&lSurvival
+| <action>%server_name%=lobby<true>TRUE<false>FALSE</action> | %server_name%=lobby2 | false
+| <action>%server_name%=lobby<false>FALSE</action> | %server_name%=lobby | 
+| <action>%server_name%=lobby<true><str_replace>%server_name%<va></str_replace>LOBBY%<elseif>%server_name%=survival<true>SURVIVAL<else>%server_name%=lobby2% | %server_name%=lobby2 | false
 ***
 ### EntityPlus
 
