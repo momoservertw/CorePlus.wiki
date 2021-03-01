@@ -100,7 +100,6 @@ Placeholder | Description | Input | Output
 --- | :---: | --- | :---:
 %str_replace%*VALUE*%*OLDCHAR*%*NEWCHAR*% | Returns a new string resulting from replacing all occurrences of oldChar in this string with newChar. | %str_replace%Momocraft%craft%{e}% | Momo
 %str_endsWith%*VALUE*%*SUFFIX*% | Tests if this string ends with the specified suffix. | %str_endsWith%Momocraft%craft% | true
-%str_endsWith%VALUE%SUFFIX% | Tests if this string ends with the specified suffix. | %str_endsWith%Momocraft%craft% | true
 %str_startsWith%VALUE%PREFIX% | Tests if this string starts with the specified prefix. | %str_endsWith%Momocraft%momo% | false
 %str_startsWith%VALUE%PREFIX%OFFSET% | Tests if the substring of this string beginning at the specified index starts with the specified prefix. | %str_startsWith%Momocraft%omo%1% | true
 %str_matches%VALUE%REGEX% | Tells whether or not this string matches the given [regular expression](https://zh.wikipedia.org/wiki/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F). | %str_matches%Momocraft%[a-zA-Z]+% | true
@@ -112,11 +111,10 @@ Placeholder | Description | Input | Output
 %str_equals%VALUE%anotherString% | Compares this String to another String, ignoring case considerations. | 
 %str_equalsIgnoreCase%VALUE%anotherString% | Compares this String to another String, ignoring case considerations. | %str_equalsIgnoreCase%Momocraft%momocraft% | true
 %str_contains%VALUE%STRING% | Returns true if and only if this string contains the specified sequence of char values. | %str_contains%Momocraft%craf% | true
-%str_charAt%VALUE%INDEX% | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | %str_charAt%Momocraft%m% | 3
+%str_charAt%VALUE%INDEX% | Returns the char value at the specified index. An index ranges from 0 to length() - 1. | %str_charAt%Momocraft%3% | m
 %str_substring%VALUE%beginIndex% | Returns a new string that is a substring of this string. | %string_substring%Momocraft%4% | craft
 %str_substring%VALUE%beginIndex%endIndex% | Returns a new string that is a substring of this string. | %str_substring%Momocraft%5%%string.length%Momocraft% | craft
-%str_split%VALUE%REGEX% | Splits this string around matches of the given regular expression. | %str_split%1+2+3{1}+% | 123
-%str_split%VALUE%REGEX%LIMIT% | Splits this string around matches of the given regular expression. | %str_split%1+2+3%+%2% | 12
+%str_split%VALUE%REGEX% | Splits this string around matches of the given regular expression. | %str_split%1+2+3%+% | 123
 
 
 #### JavaScript
@@ -133,15 +131,15 @@ Placeholder | Description | Example | Input | Output
 
 Placeholder | Description
 --- | :---:
-<if>value1...value2</if> | The placeholder will be "true" if the condition is match.
-<if>value1...value2<and>value3...value4</if> | The placeholder will be "trueValue" if the condition "..." is true.
-<if>value1...value2<and>value3...value4<or>value5...value6</if> | The placeholder will be "trueValue" if the condition "..." is true.
+\<if\>value1...value2\</if\> | The placeholder will be "true" if the condition is match.
+\<if\>value1...value2\<and\>value3...value4\</if\> | The placeholder will be "trueValue" if the condition "..." is true.
+\<if\>value1...value2\<and\>value3...value4\<or\>value5...value6\</if\> | The placeholder will be "trueValue" if the condition "..." is true.
 
 | Example | Input | Output |
 | --- | :---: | :---: |
-| <if>%server_name%=lobby</if> | %server_name%=lobby | true
-| <if>%server_name%=lobby<and>%random_number%2%=1</if> | %server_name%=lobby, %random_number%2%=2  | false
-| <if>%server_name%=lobby<and>%random_number%2%=1<or>%server_name%=lobby2</if> | %server_name%=lobby2 | false
+| \<if\>%server_name%=lobby\</if\> | %server_name%=lobby | true
+| \<if\>%server_name%=lobby\<and\>%random_number%2%=1\</if\> | %server_name%=lobby, %random_number%2%=2  | false
+| \<if\>%server_name%=lobby\<and\>%random_number%2%=1\<or\>%server_name%=lobby2\</if\> | %server_name%=lobby2 | false
 
 #### Action
 If the conditions are matched, executing the action.
@@ -149,24 +147,24 @@ If the conditions are matched, executing the action.
 
 Placeholder | Description
 --- | :---:
-<action>*CONDITION*<true>*ACTION*</action> | 
-<action>*CONDITION*<true>*ACTION*<false>*ACTION2*</action> | 
-<action>*CONDITION*<false>*ACTION*</action> | 
-<action>*CONDITION*<true>*ACTION*<elseif>CONDITION2<true>*ACTION2*<else>*ACTION*</action> | 
+\<action\>*CONDITION*\<true\>*ACTION*\</action\> | 
+\<action\>*CONDITION*\<true\>*ACTION*\<false\>*ACTION2*\</action\> | 
+\<action\>*CONDITION*\<false\>*ACTION*\</action\> | 
+\<action\>*CONDITION*\<true\>*ACTION*\<elseif\>CONDITION2\<true\>*ACTION2*\<else\>*ACTION*\</action\> | 
 
 Placeholder | Description
 --- | :---:
-<action>*CONDITION*<true>*ACTION*</action> | 
-<action>*CONDITION*<true>*ACTION*<false>*ACTION2*</action> | 
-<action>*CONDITION*<false>*ACTION*</action> | 
-<action>*CONDITION*<true>*ACTION*<elseif>CONDITION2<true>*ACTION2*<else>*ACTION*</action> | 
+\<action\>*CONDITION*\<true\>*ACTION*\</action\> | 
+\<action\>*CONDITION*\<true\>*ACTION*\<false\>*ACTION2*\</action\> | 
+\<action\>*CONDITION*\<false\>*ACTION*\</action\> | 
+\<action\>*CONDITION*\<true\>*ACTION*\<elseif\>CONDITION2\<true\>*ACTION2*\<else\>*ACTION*\</action\> | 
 
 | Example | Input | Output |
 | --- | :---: | :---: |
-| <action>%server_name%=survival<true>&a&lSurvival</action> | %server_name%=survival | &a&lSurvival
-| <action>%server_name%=lobby<true>TRUE<false>FALSE</action> | %server_name%=lobby2 | false
-| <action>%server_name%=lobby<false>FALSE</action> | %server_name%=lobby | 
-| <action>%server_name%=lobby<true><str_replace>%server_name%<va></str_replace>LOBBY%<elseif>%server_name%=survival<true>SURVIVAL<else>%server_name%=lobby2% | %server_name%=lobby2 | false
+| \<action\>%server_name%=survival\<true\>&a&lSurvival\</action\> | %server_name%=survival | &a&lSurvival
+| \<action\>%server_name%=lobby\<true\>TRUE\<false\>FALSE\</action\> | %server_name%=lobby2 | false
+| \<action\>%server_name%=lobby\<false\>FALSE\</action\> | %server_name%=lobby | 
+| \<action\>%server_name%=lobby\<true\>\<str_replace\>%server_name%\<var\>\</str_replace\>LOBBY%\<elseif\>%server_name%=survival\<true\>SURVIVAL\<else\>%server_name%=lobby2% | %server_name%=lobby2 | false
 ***
 ### EntityPlus
 
