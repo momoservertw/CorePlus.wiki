@@ -1,6 +1,7 @@
-Grouping type of entity, material, MythicMobs...
+Grouping type of entity, material, MythicMobs.
 > You can generate some groups by command: [/crp configbuilder \<group> ](https://github.com/momoservertw/CorePlus/wiki/Commands-&-Permissions)  
-> Support [placeholders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)
+> Support [placeholders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)  
+> Because the group may be the same as the type, the case of the list is sensitive.  
 ***
 **Index:**  
 - [Materials](#Materials)
