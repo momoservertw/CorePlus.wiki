@@ -3,27 +3,25 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 ***
 **Index:**  
 - [Types](#Types)
-- [Location](#Location)
-- [Blocks](#Blocks)
 ***
 ## Format
 | Type | Format | Example
 | :---: | :---: | --- | 
-| boolean | true/false | %player_allow_flight%=true
 | string | =, != | %material%!=STONE
 | number | >, <, >=, <=, =, != | %player_y%>=80
-| number | \~ | light=12~15
-| number | \~, != | light!=12~15
-| and | {&} | %item%=STONE{&}%amount%=1
-| or | {\|} | %item%=STONE{\|}%item%=DIRT
-| or | ", " | %item%=STONE, DIRT
-| and, or | {\|} | %item%=DIAMOND{&}%amount%=9{\|}%item%=DIAMOND_BLOCK{&}%amount%=1
+| number | \~ | %player_light%=12~15
+| opposite | !=, !\~, !>... | %player_light%!>12
 
-">", "<", "=", ">=", "<=", "!>", "!="...
-```
-Contidions:
-  - "VALUE1"
-  - "%PLACEHOLDER%"
-  - ""
-```
+## Conditions
+Type | Description
+--- | :---:
+*CONDITION1*\<and\>*CONDITION2*\ | Checking if the the "CONDITION1" and "CONDITION2" both matched.
+*CONDITION1*\<or\>*CONDITION2*\ | Checking if the the "CONDITION1" or "CONDITION2" is matched.
+*CONDITION1*\<and\>*CONDITION2*\<or\>*CONDITION3*\ | Checking if the the "CONDITION1" and "CONDITION2" both matched or "CONDITION3" is matched.
+
+| Example | Input | Output |
+| --- | :---: | :---: |
+| \<if\>%server_name%=lobby\</if\> | %server_name%=lobby | true
+| \<if\>%server_name%=lobby\<and\>%random_number%2%=1\</if\> | %server_name%=lobby, %random_number%2%=2  | false
+| \<if\>%server_name%=lobby\<and\>%random_number%2%=1\<or\>%server_name%=lobby2\</if\> | %server_name%=lobby2 | false
 ***
