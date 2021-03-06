@@ -125,25 +125,18 @@ Placeholder | Description | Example | Input | Output
 \<js\>SCRIPT\<var\>VAR\</js\> | Execution script. | \<js\>var input='%VALUE%';" + "var output ='' ;" + "for (i = 0; i <= input.length; i++) { " + " output = input.charAt(i) + output" + "}\<var\>output\</js\> | %VALUE%=abcdefg | gfedcba
 \<js\>SCRIPT\<var\>VAR1, VAR2\</js\> | Execution script. | \<js\>var input='%VALUE%';" + "var output ='' ;" + "for (i = 0; i <= input.length; i++) { " + " output = input.charAt(i) + output" + "}\<var\>input, output\</js\> | %VALUE%=abcdefg | abcdefg, gfedcba
 
-#### Condition
-`Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
-`Condition: "or: <or>", "and: <and>"
+#### Conditions
+More information: [conditions](https://github.com/momoservertw/CorePlus/wiki/Conditions)
 
 Placeholder | Description
 --- | :---:
-\<if\>value1...value2\</if\> | The placeholder will be "true" if the condition is match.
-\<if\>value1...value2\<and\>value3...value4\</if\> | The placeholder will be "trueValue" if the condition "..." is true.
-\<if\>value1...value2\<and\>value3...value4\<or\>value5...value6\</if\> | The placeholder will be "trueValue" if the condition "..." is true.
-
-| Example | Input | Output |
-| --- | :---: | :---: |
-| \<if\>%server_name%=lobby\</if\> | %server_name%=lobby | true
-| \<if\>%server_name%=lobby\<and\>%random_number%2%=1\</if\> | %server_name%=lobby, %random_number%2%=2  | false
-| \<if\>%server_name%=lobby\<and\>%random_number%2%=1\<or\>%server_name%=lobby2\</if\> | %server_name%=lobby2 | false
+\<if\>*CONDITION1*\<and\>*CONDITION2*\</if\> | Checking if the the "CONDITION1" and "CONDITION2" both matched.
+\<if\>*CONDITION1*\<or\>*CONDITION2*\</if\> | Checking if the the "CONDITION1" or "CONDITION2" is matched.
+\<if\>*CONDITION1*\<and\>*CONDITION2*\<or\>*CONDITION3*\</if\> | Checking if the the "CONDITION1" and "CONDITION2" both matched or "CONDITION3" is matched.
 
 #### Action
 If the conditions are matched, executing the action.
-> The condition is the same format without "<if>" and "</if>".
+> The condition is the same format without "\<if\>" and "\</if\>".
 
 Placeholder | Description
 --- | :---:
