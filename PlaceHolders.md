@@ -76,7 +76,9 @@ Placeholder | Target | Description | Example
 %*TARGET*_itemjoin_node%*SLOT*% | block, item | Gets the itemjoin node in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | menu
 %*TARGET*_is_menu%*SLOT*% | block, item | If the item in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot) is server menu. Needs to setup in CorePlus/config.yml | true
 %*TARGET*_skull_textures%*SLOT*% | block, item | Gets the item's skull textures in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | TEXTURES_VALUE
-
+%*TARGET*_location%*LOCATION*% | player, entity, block, location | If the target is in the [location](https://github.com/momoservertw/CorePlus/wiki/Location). | true
+%*TARGET*_blocks%*BLOCKS*% | player, entity, block, location | If the target is nearby certain [block](https://github.com/momoservertw/CorePlus/wiki/Blocks). | true
+%*TARGET*_condition*CONDITION*% | player, entity, block, location | If the target is match the [conditions](https://github.com/momoservertw/CorePlus/wiki/Conditions). | true
 ***
 ### New Target
 
@@ -91,7 +93,7 @@ Placeholder | Description | Example
 %random_player_except%*PLAYER1,PLAYER2*% | To get a random online player except for some players. | Momocraft
 ***
 ### Custom
-`Space: "{s}"`  
+`Space: "{s}"`  b
 `Empty: "{e}"`  
 
 #### String
