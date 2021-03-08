@@ -1,5 +1,5 @@
-**Commands can be executed by following types.**  
-Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholders).
+Using placeholders to check conditions.
+More information: [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholders).
 ***
 **Index:**  
 - [Format](#Format)
@@ -37,5 +37,19 @@ Type | Description
 
 ***
 ## Examples
-
+### 1. In certain server
+```
+ServerLobby:
+  - "%server_name%=lobby"
+```
+### 2. In the areas or worlds
+```
+NormalWorlds:
+  - "%player_location%NormalWorlds%"
+```
+### 3. Nearby certain blocks.
+```
+InWitherRose:
+  - "%player_blocks%NormalWorlds%"
+```
 ***
