@@ -1,8 +1,9 @@
 Using placeholders to check conditions.
 More information: [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholders).
 ***
-**Index:**  
+**Index:**
 - [Format](#Format)
+- [Examples](#Examples)
 ***
 ## Format
 | Type | Format | Example
