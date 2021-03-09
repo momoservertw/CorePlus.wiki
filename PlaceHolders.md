@@ -133,7 +133,7 @@ Placeholder | Description | Example | Input | Output
 \<js\>SCRIPT\<var\>VAR1, VAR2\</js\> | Execution script. | \<js\>var input='%VALUE%';" + "var output ='' ;" + "for (i = 0; i <= input.length; i++) { " + " output = input.charAt(i) + output" + "}\<var\>input, output\</js\> | %VALUE%=abcdefg | abcdefg, gfedcba
 
 #### Conditions
-More information: [conditions](https://github.com/momoservertw/CorePlus/wiki/Conditions)
+More information: [conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
 
 Placeholder | Description
 --- | :---:
