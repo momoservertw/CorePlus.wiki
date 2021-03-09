@@ -35,8 +35,6 @@ Type | Description
 | %server_name%=lobby\<and\>%random_number%2%=1 | %server_name%=lobby, %random_number%2%=2  | false
 | %server_name%=lobby\<and\>%random_number%2%=1\<or\>%server_name%=lobby2 | %server_name%=lobby2 | false
 ***
-
-***
 ## Examples
 ### 1. In certain server
 ```
