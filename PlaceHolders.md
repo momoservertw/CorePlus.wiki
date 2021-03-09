@@ -31,7 +31,16 @@ Placeholder | Target | Description | Example
 %*TARGET*_points% | player(offline) | The [points](https://dev.bukkit.org/projects/playerpoints) of player has. | 100
 ***
 ### General
-> > If the player is offline, the placeholder of player without "(offline)" will return nothing.  
+> If the player is offline, the placeholder of player without "(offline)" will return nothing.  
+
+| Target| Description
+| :---: | --- |
+player | The main target player.
+entity | The main target entity.
+block | The main target block.
+item | The main target item.
+TARGET_1 | The first target when there are multiple targets. The value is the same as "TARGET".
+TARGET_NUMBER | The number "NUMBER" of target when there are multiple targets.
 
 Placeholder | Target | Description | Example
 --- | :---: | --- | :---:
@@ -76,12 +85,9 @@ Placeholder | Target | Description | Example
 %*TARGET*_itemjoin_node%*SLOT*% | block, item | Gets the itemjoin node in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | menu
 %*TARGET*_is_menu%*SLOT*% | block, item | If the item in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot) is server menu. Needs to setup in CorePlus/config.yml | true
 %*TARGET*_skull_textures%*SLOT*% | block, item | Gets the item's skull textures in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | TEXTURES_VALUE
-%*TARGET*_location%*LOCATION*% | player, entity, block, location | If the target is in the [location](https://github.com/momoservertw/CorePlus/wiki/Location). | true
-%*TARGET*_blocks%*BLOCKS*% | player, entity, block, location | If the target is nearby certain [block](https://github.com/momoservertw/CorePlus/wiki/Blocks). | true
-%*TARGET*_condition*CONDITION*% | player, entity, block, location | If the target is match the [conditions](https://github.com/momoservertw/CorePlus/wiki/Conditions). | true
-***
-### New Target
-
+%*TARGET*_location%*LOCATION*% | player, entity, block, location | If the target is in the [Location](https://github.com/momoservertw/CorePlus/wiki/location.yml). | true
+%*TARGET*_blocks%*BLOCKS*% | player, entity, block, location | If the target is nearby certain [Blocks](https://github.com/momoservertw/CorePlus/wiki/blocks.yml). | true
+%*TARGET*_condition*CONDITION*% | player, entity, block, location | If the target is match the [Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml). | true
 ***
 ### Other
 Placeholder | Description | Example
