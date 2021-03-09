@@ -87,7 +87,6 @@ Placeholder | Target | Description | Example
 %*TARGET*_skull_textures%*SLOT*% | block, item | Gets the item's skull textures in the [slot](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders#slot). | TEXTURES_VALUE
 %*TARGET*_location%*LOCATION*% | player, entity, block, location | If the target is in the [Location](https://github.com/momoservertw/CorePlus/wiki/location.yml). | true
 %*TARGET*_blocks%*BLOCKS*% | player, entity, block, location | If the target is nearby certain [Blocks](https://github.com/momoservertw/CorePlus/wiki/blocks.yml). | true
-%*TARGET*_condition*CONDITION*% | player, entity, block, location | If the target is match the [Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml). | true
 ***
 ### Other
 Placeholder | Description | Example
@@ -138,6 +137,7 @@ More information: [conditions](https://github.com/momoservertw/CorePlus/wiki/Con
 
 Placeholder | Description
 --- | :---:
+%condition%*CONDITION*% |  Checking if the the "[Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml)" in condition.yml is matched.
 \<if\>*CONDITION1*\<and\>*CONDITION2*\</if\> | Checking if the the "CONDITION1" and "CONDITION2" both matched.
 \<if\>*CONDITION1*\<or\>*CONDITION2*\</if\> | Checking if the the "CONDITION1" or "CONDITION2" is matched.
 \<if\>*CONDITION1*\<and\>*CONDITION2*\<or\>*CONDITION3*\</if\> | Checking if the the "CONDITION1" and "CONDITION2" both matched or "CONDITION3" is matched.
