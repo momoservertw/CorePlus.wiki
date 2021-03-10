@@ -9,7 +9,7 @@
 ## **Feature**
 * **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
 * **[PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)**
-* **[Conditions](https://github.com/momoservertw/CorePlus/wiki/Conditions)**
+* **[Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml)**
   * **[Location](https://github.com/momoservertw/CorePlus/wiki/location.yml)**
   * **[Blocks](https://github.com/momoservertw/CorePlus/wiki/blocks.yml)**
 * **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/groups.yml)**
