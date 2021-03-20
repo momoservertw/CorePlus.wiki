@@ -170,10 +170,17 @@ Placeholder | Description
 ***
 ### EntityPlus
 
+Features | Available | Example
+:---: | --- | :---:
+Spawn, Limit, Purge  | entity | %entity_cave%
+Drop | player, entity | %player_cave%
+Damage | entity, trigger | %trigger_cave%
+
 Placeholder | Description | Example
 --- | --- | :---:
 %spawner% | To get the type of new entity or spawner. | ZOMBIE
 %new_spawner% | To get the display name of the new entity. | Zombie
+%nearbyplayers% | List the nearby players. | Momocraft, Steve
 ***
 ### PlayerdataPlus
 
