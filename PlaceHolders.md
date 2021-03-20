@@ -69,6 +69,7 @@ Placeholder | Target | Description | Example
 %*TARGET*_liquid% | player, entity, block, location | The location is in liquid or not. | true
 %*TARGET*_solid% | player, entity, block, location | The location is in solid or not. | false
 %*TARGET*_cave% | player, entity, block, location | The location is in cave or not. Searching radius: 3 blocks | true
+%*TARGET*_outside% | player, entity, block, location | The location is under the sun or not. | true
 %*TARGET*_residence% | player, entity, block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | spawn
 %*TARGET*_in_residence% | player, entity, block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | true
 %*TARGET*_is_usable% | block, item, material | If the material is door, button, crafing_table, etc. | true
