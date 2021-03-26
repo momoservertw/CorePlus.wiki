@@ -37,10 +37,11 @@ Placeholder | Target | Description | Example
 | :---: | --- |
 player | The main target player.
 entity | The main target entity.
+entity | The main target entity type.
 block | The main target block.
 item | The main target item.
-TARGET_1 | The first target when there are multiple targets. The value is the same as "TARGET".
-TARGET_NUMBER | The number "NUMBER" of target when there are multiple targets.
+~~TARGET_1~~ | The first target of targets if the event has multiple targets.
+~~TARGET_NUMBER~~ | The number "NUMBER" of target when there are multiple targets.
 
 Placeholder | Target | Description | Example
 --- | :---: | --- | :---:
@@ -174,13 +175,16 @@ Features | Available | Example
 :---: | --- | :---:
 Spawn, Limit, Purge  | entity | %entity_cave%
 Drop | player, entity | %player_cave%
-Damage | entity, trigger | %trigger_cave%
+Damage | entity, target(=entity), trigger, player(=trigger) | %trigger_cave%
+Spawner | block, entity | %block_cave%
 
-Placeholder | Description | Example
+Spawner | Description | Example
 --- | --- | :---:
-%spawner% | To get the type of new entity or spawner. | ZOMBIE
-%new_spawner% | To get the display name of the new entity. | Zombie
-%nearbyplayers% | List the nearby players. | Momocraft, Steve
+%spawner% | To type of spawner. | ZOMBIE
+%spawner_type_local% | The the local language of spawner type. | Zombie
+%new_spawner% | To type of new spawner. | CREEPER
+%new_spawner_type_local% | The the local language of spawner type. | Creeper
+%nearbyplayers% | The list of nearby players. | Momocraft, Steve
 ***
 ### PlayerdataPlus
 
