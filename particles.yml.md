@@ -34,14 +34,14 @@ particle-group: <group>
 > particles.yml
 
 Particles:
-  Slime:
+  Example:
     Type: SLIME
     Amount: 3
     Run:
       Times: 8
       Interval: 20
 ```
-* **Slime** - The name of this group.
+* **Example** - The name of this group.
 * **Type** - [Particle type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).
 * **Amount** - The amount of particle.
 * **Run**
