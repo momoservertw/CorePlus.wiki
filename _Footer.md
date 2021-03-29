@@ -1,4 +1,3 @@
-***
 ![](https://i.imgur.com/Y7UmA8C.jpg)  
 **Server website:** [momocraft.tw](momocraft.tw)  
 *(Not updated for a long time)*  
