@@ -5,6 +5,7 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 - [Types](#Types)
 - [Custom](#Custom)
 - [Online Players](#Online-Players)
+- [Multiple Targets](#Multiple-Targets)
 - [Multiple Commands](#Multiple-Commands)
 ***
 ## Types
@@ -46,21 +47,15 @@ Message | ✖ | Sends message to player. | message: \<message\>
 [Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | ✔ | Sends a formatted command to player. | custom: \<group\>, \<args...\>
 ***
 ### Condition
-`Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
-`Or: "{|}"`  
-`And: "{&}"`
+To execute command by the condition.
+More information: [Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
 ```
-condition: ..., command
-condition: ..., command1{false}command2
-condition: ..., {true}command1{false}command2
-condition: ..., {false}command
+condition: <condition>, command
+condition: <condition>, command1{false}command2
+condition: <condition>, {true}command1{false}command2
+condition: <condition>, {false}command
 ```
 
-| Example | Input | Output |
-| --- | :---: | :---: |
-| condition: %amount%>=10, command | %amount%=100 | command
-| condition: %server_name%!=lobby, {true}command1{false}command2 | %server_name%=survival | command1
-| condition: %server_name%=lobby{&}%random_number%2%=1{\|}%server_name%=lobby2, {true}command1{false}command2 | %server_name%=lobby | command1
 ***
 ### Custom Command
 To send frequently used commands with placeholders.  
@@ -95,7 +90,7 @@ If the command can execute for all online players.
 | :---: | --- | --- |  
 | all-COMMAND_TYPE | Executes commands for every online players. | - "all-message: Message test" |  
 ***
-### Multiple Players
+### Multiple Targets
 Some features have multiple targets.  
 ```
 Targets-Commands:
