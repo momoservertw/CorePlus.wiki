@@ -8,30 +8,42 @@ Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholder
 - [Multiple Commands](#Multiple-Commands)
 ***
 ## Types
+```
+< Command >
+Console: /crp cmd <COMMAND>
+Player: /crp cmdplayer <player> <COMMAND>
+```
+```
+< Configuration >
+Commands:
+  - "COMMAND1"
+  - "COMMAND2"
+```
 > Command: No need to add "/" in front.  
 
- Type | Depiction | Format
-| :---: | --- | --- |  
-Player command | Executes the player command. | player: \<command\>
-Console command | Executes the command by server. | console: \<command\>
-Operator command | Executes the player command as operator. It will bypass that command permission. | op: \<command\>
-BungeeCord command | Executes BungeeCord command. | bungee: \<command\>
-Switch server | Sends player to another server. | switch: \<server\>
-Broadcast | Sends the message to all players. | broadcast: \<message\>
-Discord | Sends the message to discord channel. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord: \<chanal\>, \<message\>
-Discord Chat | Sends the message to discord channel from player. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord-chat: \<chanal\>, \<message\>
-Chat | Executes the player | chat: \<message\>
-Message | Sends message to player. | message: \<message\>
-[Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | Sends a title message to the player. Using ", " to separate the title and subtitle. | title: \<title\>, \<subtitle\>
-[Title Message Group](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | Sends a title message to the player. Using " /n " to separate the title and subtitle. | title: \<group\>, \<title\>, \<subtitle\>
-[Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | Sends a action bar message to the player. | actionbar: \<message\> | Sends the message to console. | - "print: \<message\>" |  
-[Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | To add text in the "CorePlus/Logs" | log: \<message\>
-[Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | Displays particles. | particle: \<group\>
-[Particle Group](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | Displays particles from. | particle: \<group\>
-[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound: ENTITY_PLAYER_LEVELUP, 1, 1
-[Sound Group](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound-custom: \<group\>
-[Condition](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Condition) | Sends a command by conditions. | condition: \<condition\>, \<custom command\>
-[Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a formatted command to player. | custom: \<group\>, \<args...\>
+| Type | From Console | Depiction | Format
+| :---: | :---: |  --- | ---   
+Player command | ✖ | Executes the player command. | player: \<command\>
+Console command | ✔ | Executes the command by server. | console: \<command\>
+Operator command | ✖ | Executes the player command as operator. It will bypass that command permission. | op: \<command\>
+BungeeCord command | ✔ | Executes BungeeCord command. | bungee: \<command\>
+Switch server | ✖ | Sends player to another server. | switch: \<server\>
+Broadcast | ✔ | Sends the message to all players. | broadcast: \<message\>
+Discord | ✔ | Sends the message to discord channel. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord: \<chanal\>, \<message\>
+Discord Chat | ✖ | Sends the message to discord channel from player. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord-chat: \<chanal\>, \<message\>
+Chat | ✖ | Executes the player | chat: \<message\>
+Message | ✖ | Sends message to player. | message: \<message\>
+[Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | ✖ | Sends a title message to the player. Using ", " to separate the title and subtitle. | title: \<title\>, \<subtitle\>
+[Title Message Group](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | ✖ | Sends a title message to the player. Using " /n " to separate the title and subtitle. | title: \<group\>, \<title\>, \<subtitle\>
+[Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | ✖ | Sends a action bar message to the player. | actionbar: \<message\> | Sends the message to console. | - "print: \<message\>" |  
+[Action Bar Group](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | ✖ | Sends a action bar message to the player. | actionbar: \<message\> | Sends the message to console. | - "print: \<message\>" |  
+[Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | ✔ | To add text in the "CorePlus/Logs" | log: \<message\>
+[Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | ✖ | Displays particles. | particle: \<group\>
+[Particle Group](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | ✖ | Displays particles from. | particle: \<group\>
+[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | ✖ | Sends a sound to player. | sound: ENTITY_PLAYER_LEVELUP, 1, 1
+[Sound Group](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | ✖ | Sends a sound to player. | sound-custom: \<group\>
+[Condition](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Condition) | ✔ | Sends a command by conditions. | condition: \<condition\>, \<custom command\>
+[Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | ✔ | Sends a formatted command to player. | custom: \<group\>, \<args...\>
 ***
 ### Condition
 `Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
@@ -85,10 +97,10 @@ If the command can execute for all online players.
 ***
 ### Multiple Players
 Some features have multiple targets.  
-
-| Type | Depiction | Example |
-| :---: | --- | --- |  
-| targets-COMMAND_TYPE | Executes commands for every target players. | - "target-message: Message test" |  
+```
+Targets-Commands:
+  - ""
+```
 ***
 ### Multiple Commands
 Executing multiple commands in one line. Just separating the commands with "**{n}**".  
