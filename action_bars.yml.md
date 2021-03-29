@@ -12,10 +12,10 @@ actionbar: <message> -t:<times> -i:<interval>
 Example: /crp cmdplayer <player> actionbar: &4Warning! -t:5 -i:20
 ```
 
-| Arg | Depiction | Example
-| :---: | --- | ---
--t:\<times\> | The repeat times of showing particle. | -t:2
--i:\<interval\> | The repeat interval of showing particle. | -i:20
+| Arg | Depiction | Default |Example
+| :---: | --- | :---: | ---
+-t:\<times\> | The repeat times. | 1 | -t:2
+-i:\<interval\> | The repeat interval. | 20 | -i:20
 ***
 ## Group
 ```
