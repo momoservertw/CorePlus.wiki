@@ -1,6 +1,9 @@
-**Using command to display advance particles.**  
-**This feature is not very complete yet.**
-
+Using command to display advance particles.
+***
+**Index:**  
+- [Types](#Types)
+- [Custom](#Custom)
+***
 | Type | Format | Depiction | Command Example |
 | :---: | --- | --- | --- | 
 | particle | particle: Group| To display a particle. | - "particle: Barrier" |  
