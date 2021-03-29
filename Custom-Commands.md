@@ -1,4 +1,4 @@
-Commands can be executed by following types.  
+Commands can execute by following types.  
 Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholders).
 ***
 **Index:**  
@@ -32,23 +32,25 @@ Switch server | ✖ | Sends player to another server. | switch: \<server\>
 Broadcast | ✔ | Sends the message to all players. | broadcast: \<message\>
 Discord | ✔ | Sends the message to discord channel. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord: \<chanal\>, \<message\>
 Discord Chat | ✖ | Sends the message to discord channel from player. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord-chat: \<chanal\>, \<message\>
-Chat | ✖ | Executes the player | chat: \<message\>
+Chat | ✖ | Sends the message from player. | chat: \<message\>
+Chat Operator | ✖ | Sends the message from player as operator without the chat limit. | chat-op: \<message\>
 Message | ✖ | Sends message to player. | message: \<message\>
-[Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | ✖ | Sends a title message to the player. Using ", " to separate the title and subtitle. | title: \<title\>, \<subtitle\>
-[Title Message Group](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | ✖ | Sends a title message to the player. Using " /n " to separate the title and subtitle. | title: \<group\>, \<title\>, \<subtitle\>
-[Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | ✖ | Sends a action bar message to the player. | actionbar: \<message\> | Sends the message to console. | - "print: \<message\>" |  
-[Action Bar Group](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | ✖ | Sends a action bar message to the player. | actionbar: \<message\> | Sends the message to console. | - "print: \<message\>" |  
-[Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | ✔ | To add text in the "CorePlus/Logs" | log: \<message\>
-[Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | ✖ | Displays particles. | particle: \<group\>
-[Particle Group](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | ✖ | Displays particles from. | particle: \<group\>
-[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | ✖ | Sends a sound to player. | sound: ENTITY_PLAYER_LEVELUP, 1, 1
-[Sound Group](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | ✖ | Sends a sound to player. | sound-custom: \<group\>
+[Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | ✖ | Sends a title message to the player. Using "\n" to separate the title and subtitle. | title: \<message\> [attributes]
+[Title Message Group](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | ✖ | Sends a title message to the player from title_messages.yml | title-grouup: \<group\>, \<message\>
+[Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | ✖ | Sends a action bar message to the player. | actionbar: \<message\> [attributes]
+[Action Bar Group](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | ✖ | Sends a action bar message to the player from action_bars.yml. | actionbar-group: \<message\>
+[Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | ✔ | Adds text in the file "CorePlus/Logs/latest.log" | log: \<message\>
+[Log group](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | ✔ | Adds text in the file from the logs.yml | log-group: \<group\> \<message\>
+[Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | ✖ | Displays particles. | particle: \<particle\> [attributes]
+[Particle Group](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | ✖ | Displays particles  from particles.yml. | particle-group: \<group\>
+[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | ✖ | Sends a sound to player. | sound: \<particle\> [attributes]
+[Sound Group](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | ✖ | Sends a sound to player from sounds.yml. | sound-group: \<group\>
 [Condition](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Condition) | ✔ | Sends a command by conditions. | condition: \<condition\>, \<custom command\>
 [Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | ✔ | Sends a formatted command to player. | custom: \<group\>, \<args...\>
 ***
 ### Condition
-To execute command by the condition.
-More information: [Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
+To execute command by the condition.  
+More information: [Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml)  
 ```
 condition: <condition>, command
 condition: <condition>, command1{false}command2
@@ -57,18 +59,18 @@ condition: <condition>, {false}command
 ```
 
 ***
-### Custom Command
+### Custom
 To send frequently used commands with placeholders.  
 > Command placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
 ```
-> Input: custom command
+> Input
 
 Commands:
   - "custom: Reward - Diamond"
   - "custom: Cgl - Lottery ticket, Jackpot, $10,000"
 ```
 ```
-> Process: commands.yml
+> commands.yml
 
 Custom-Commands:
   Reward:
@@ -77,27 +79,30 @@ Custom-Commands:
     - "broadcast: &6Congratulate &e%player% &6use &f%cmd_arg1% &8- &6Get the %cmd_arg2% &7<&f%cmd_arg3%&7>"
 ```
 ```
-> Output: normal command
-  
+> Output
+
 - "message: &6&lReward&c✤ &fDiamond"
 - "broadcast: &6Congratulate &e%player% &6use &fLottery ticket &8- &6Get the Jackpot &7<&f$10,000&7>"
 ```
 ***
 ### Online Players
-If the command can execute for all online players.
-
-| Type | Depiction | Example |
-| :---: | --- | --- |  
-| all-COMMAND_TYPE | Executes commands for every online players. | - "all-message: Message test" |  
+Executes the commands from all online players.
+```
+Commands:
+  - "all-COMMAND_TYPE: <command>"
+```
 ***
 ### Multiple Targets
 Some features have multiple targets.  
 ```
 Targets-Commands:
-  - ""
+  - <command>
 ```
 ***
 ### Multiple Commands
 Executing multiple commands in one line. Just separating the commands with "**{n}**".  
-` - "console: say line1{n}console: say line2"`
+```
+Commands:
+ - "<command>{n}<command>"
+```
 ***
