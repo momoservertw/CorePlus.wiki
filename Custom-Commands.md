@@ -1,4 +1,4 @@
-**Commands can be executed by following types.**  
+Commands can be executed by following types.  
 Support [Placeholders](https://github.com/momoservertw/CorePlus/wiki/Placeholders).
 ***
 **Index:**  
@@ -19,18 +19,19 @@ BungeeCord command | Executes BungeeCord command. | bungee: \<command\>
 Switch server | Sends player to another server. | switch: \<server\>
 Broadcast | Sends the message to all players. | broadcast: \<message\>
 Discord | Sends the message to discord channel. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord: \<chanal\>, \<message\>
-Discord-Chat | Sends the message to discord channel from player. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord-chat: \<chanal\>, \<message\>
+Discord Chat | Sends the message to discord channel from player. Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | discord-chat: \<chanal\>, \<message\>
 Chat | Executes the player | chat: \<message\>
 Message | Sends message to player. | message: \<message\>
-[Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | Sends a title message to the player. Using " /n " to separate the title and subtitle. | title: Titile /n Subtitle
-[Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | Sends a action bar message to the player. | actionbar: Action Bar test
-Print | Sends the message to console. | - "print: \<message\>" |  
+[Title Message](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | Sends a title message to the player. Using ", " to separate the title and subtitle. | title: \<title\>, \<subtitle\>
+[Title Message Group](https://github.com/momoservertw/CorePlus/wiki/title_message.yml) | Sends a title message to the player. Using " /n " to separate the title and subtitle. | title: \<group\>, \<title\>, \<subtitle\>
+[Action Bar](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml) | Sends a action bar message to the player. | actionbar: \<message\> | Sends the message to console. | - "print: \<message\>" |  
 [Log](https://github.com/momoservertw/CorePlus/wiki/logs.yml) | To add text in the "CorePlus/Logs" | log: \<message\>
-[Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | Displays particles. | particle: Barrier
+[Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | Displays particles. | particle: \<group\>
+[Particle Group](https://github.com/momoservertw/CorePlus/wiki/particles.yml) | Displays particles from. | particle: \<group\>
 [Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound: ENTITY_PLAYER_LEVELUP, 1, 1
-[Sound Group](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound-custom: Succeed  
-[Condition](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Condition) | Sends a command by conditions. | condition: %server_name%!=lobby, console: say server_name=lobby
-[Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a formatted command to player. | custom: reward, Gold
+[Sound Group](https://github.com/momoservertw/CorePlus/wiki/sounds.yml) | Sends a sound to player. | sound-custom: \<group\>
+[Condition](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Condition) | Sends a command by conditions. | condition: \<condition\>, \<custom command\>
+[Custom](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands#Custom) | Sends a formatted command to player. | custom: \<group\>, \<args...\>
 ***
 ### Condition
 `Comparator: ">", "<", "=", ">=", "<=", "!>", "!="...`  
