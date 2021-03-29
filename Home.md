@@ -1,12 +1,11 @@
 ##  Minecraft server plugin
-***The API contains all utils for my plugins.***
+***Contains some utility functions and the function library of my plugin.***
 
 ![](https://imgur.com/zHLpWRD.png)
 
 **Spigot:** [https://www.spigotmc.org/resources/#####/](https://www.spigotmc.org/resources/entityplus.70592/)  
-
-**Author:** [Momocraft](https://github.com/momoservertw)
-
+**Author:** [Momocraft](https://github.com/momoservertw)  
+***
 # Features​
 **1. Improved the plugins performance**
 To separate the common functions in every plugins like "Custom Commands". So my plugins will not longer need to store them in the memory.
@@ -29,6 +28,6 @@ This plugin is developed and published by me. It is strictly prohibited to claim
 
 ＊本插件由本人開發、發布，嚴禁宣稱為自己的作品，尊重智慧財產權，若有侵權行為將採取法律訴訟，並不再發布最新代碼。此插件之原始碼可自由更改，使用請依據「GNU普通通用公共許可證v3.0」，若使用該全部或部分原始碼，請開源回饋給社群。
 
-**GNU Lesser General Public License v3.0**
+**GNU Lesser General Public License v3.0**  
 Permissions of this copyleft license are conditioned on making available complete source code of licensed works and modifications under the same license or the GNU GPLv3. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights. However, a larger work using the licensed work through interfaces provided by the licensed work may be distributed under different terms and without source code for the larger work.
 ***
