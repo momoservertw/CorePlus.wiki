@@ -1,9 +1,27 @@
 **Using command to send advance sounds.**  
+***
+## Normal
+`Format: "particle: -p:Particle, -a:Amount -t:Times -i:Interval -x:OffsetX -y:OffsetY -z:OffsetZ -e:Extra -m:Material -c:Color -rgb:0,0,0"`
 
-| Type | Format | Depiction | Command Example
-| :---: | --- | --- | --- | 
-| sound | sound: Group| To display a particle. | - "sound-group: SlimeJump"  
+Arg | Depiction | Example
+:---: | --- | ---
+-p:Particle |
+-a:Amount |
+-t:Times |
+-i:Interval | 
+-x:OffsetX | 
+-y:OffsetY | 
+-z:OffsetZ | 
+-e:Extra | 
+-m:Material | 
+-c:Color | 
+-rgb:0,0,0 | 
+
+## Group
+Sending sound to player from sound.yml.
 ```
+Format: "sound-group: SlimeJump"
+
 Sound:
   SlimeJump:
     Type: ENTITY_SLIME_JUMP
