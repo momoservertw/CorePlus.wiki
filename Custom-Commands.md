@@ -60,29 +60,26 @@ condition: <condition>, {false}command
 
 ***
 ### Custom
-To send frequently used commands with placeholders.  
-> Command placeHolder: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...  
+Create commands in commands.yml.  
+Useful to format the commands and replace the placeholders.  
 ```
-> Input
-
 Commands:
-  - "custom: Reward - Diamond"
-  - "custom: Cgl - Lottery ticket, Jackpot, $10,000"
+  - "custom: <group>, <arg1>, <arg2>, <arg...>"
+  - "custom: <group>, <arg1>, ij: <itemNode>, <arg...>"
 ```
+* **group** - The group name in commands.yml.
+* **arg?** - The value of the placeholder "%cmd_arg?%".
+* **ij: \<itemNode\>** - The custom item name of [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12661/).
+  
+**> Example**
 ```
-> commands.yml
-
+Command: "custom: Announcement, Lottery ticket, Jackpot, $10,000"
+   ⬇
 Custom-Commands:
-  Reward:
-    - "message: &6&lReward&c✤ &f%cmd_arg1%"
-  Cgl:
-    - "broadcast: &6Congratulate &e%player% &6use &f%cmd_arg1% &8- &6Get the %cmd_arg2% &7<&f%cmd_arg3%&7>"
-```
-```
-> Output
-
-- "message: &6&lReward&c✤ &fDiamond"
-- "broadcast: &6Congratulate &e%player% &6use &fLottery ticket &8- &6Get the Jackpot &7<&f$10,000&7>"
+  Announcement:
+    - "broadcast: %player% won [%cmd_arg2%: %cmd_arg3%] with %cmd_arg1%."
+   ⬇
+Command: "broadcast: %player% won [Jackpot: $10,000] with Lottery ticket."
 ```
 ***
 ### Online Players
@@ -96,7 +93,7 @@ Commands:
 Some features have multiple targets.  
 ```
 Targets-Commands:
-  - <command>
+  - "<command>"
 ```
 ***
 ### Multiple Commands
