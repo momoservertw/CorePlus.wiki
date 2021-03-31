@@ -25,6 +25,7 @@ Placeholder | Target | Description | Example
 --- | :---: | --- | :---:
 %*TARGET*_last_login% | player(offline) | Gets the last date and time that this player was witnessed on this server. | 
 %*TARGET*_has_played% | player(offline) | | false
+%*TARGET*_gamemode% | player | | CREATIVE
 %*TARGET*_flying% | player | | true
 %*TARGET*_sneaking% | player | | true
 %*TARGET*_money% | player(offline) | The money of player has. | 1000
@@ -40,8 +41,6 @@ entity | The main target entity.
 entity | The main target entity type.
 block | The main target block.
 item | The main target item.
-~~TARGET_1~~ | The first target of targets if the event has multiple targets.
-~~TARGET_NUMBER~~ | The number "NUMBER" of target when there are multiple targets.
 
 Placeholder | Target | Description | Example
 --- | :---: | --- | :---:
