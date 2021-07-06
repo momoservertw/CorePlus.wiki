@@ -45,8 +45,8 @@ item | The main target item.
 Placeholder | Target | Description | Example
 --- | :---: | --- | :---:
 %*TARGET*% | player(offline), entity, block, item, material | The target name. | Momocraft
-%*TARGET*_type% | entity, block, item, material | The target type. | Momocraft
-%*TARGET*_type_local% | entity, block, item, material | The the local language of target type. | Momocraft
+%*TARGET*_type% | entity, block, item, material | The target type. | ZOMBIE
+%*TARGET*_type_local% | entity, block, item, material | The the local language of target type. | 殭屍
 %*TARGET*_display_name% | player, entity, item | | §c§lZombie King
 %*TARGET*_has_custom_name% | player, entity, item | | true
 %*TARGET*_amount% | item | | 64
@@ -60,15 +60,13 @@ Placeholder | Target | Description | Example
 %*TARGET*_loc_x%*NUMBER*% | player, entity, block, location |The coordinate of x and offset value. | 101
 %*TARGET*_loc_y%*NUMBER*% | player, entity, block, location |The coordinate of y and offset value. | 81
 %*TARGET*_loc_z%*NUMBER*% | player, entity, block, location |The coordinate of z and offset value. | 101
-%*TARGET*_nearby_players_name%*RADIUS*% | player, entity, block, location | | Momocraft, AllBye
-%*TARGET*_nearby_players_display_name%*RADIUS*% | player, entity, block, location | | Momocraft, AllBye
-%*TARGET*_nearby%*TYPE*%*name/type*%*GROUP*%*RADIUS*% | player, entity, block, location | Getting the nearby targets' name or type. TYPE: "entities, materials", "mythicmobs". GROUP: Custom group in CorePlus/groups.yml. More information: [group.yml](https://github.com/momoservertw/CorePlus/wiki/groups.yml) | Momocraft, §c§lZombie King, CREEPER
+%*TARGET*_nearby%*TYPE*%*name/type/amount*%*GROUP*%*RADIUS*% | player, entity, block, location | Getting the nearby targets' name, type, or amount. TYPE: "players", "entities, materials", "mythicmobs". GROUP: "all", Custom group in CorePlus/groups.yml. More information: [group.yml](https://github.com/momoservertw/CorePlus/wiki/groups.yml) | Momocraft, §c§lZombie King, CREEPER
 %*TARGET*_world_time% | player, entity, block, location | The world time. | 23850
 %*TARGET*_boimes% | player, entity, block, location | | DESERT
 %*TARGET*_light% | player, entity, block, location | Mobs spawn: ">8", Crop grow: ">9", Ice melts: ">12". More information: [Light](https://minecraft.gamepedia.com/Light) | 15
 %*TARGET*_liquid% | player, entity, block, location | The location is in liquid or not. | true
 %*TARGET*_solid% | player, entity, block, location | The location is in solid or not. | false
-%*TARGET*_cave% | player, entity, block, location | The location is in cave or not. Searching radius: 3 blocks | true
+%*TARGET*_cave% | player, entity, block, location | 【malfunction】The location is in cave or not. Searching radius: 3 blocks | true
 %*TARGET*_outside% | player, entity, block, location | The location is under the sun or not. | true
 %*TARGET*_residence% | player, entity, block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | spawn
 %*TARGET*_in_residence% | player, entity, block, location | The location's [residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/) name. | true
