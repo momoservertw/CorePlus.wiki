@@ -30,6 +30,7 @@ Placeholder | Target | Description | Example
 %*TARGET*_sneaking% | player | | true
 %*TARGET*_money% | player(offline) | The money of player has. | 1000
 %*TARGET*_points% | player(offline) | The [points](https://dev.bukkit.org/projects/playerpoints) of player has. | 100
+%*TARGET*_perm_PERMISSION% | player(offline) | Checks if the target has certain permission node. | true
 ***
 ### General
 > If the player is offline, the placeholder of player without "(offline)" will return nothing.  
