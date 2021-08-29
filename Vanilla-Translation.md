@@ -34,7 +34,7 @@ You will get a data like this.
 
 f4765b5def19db3e346b6ad469cc2a6444e09ba6
 ```
-4. Create a folder named "Vanilla-Translation" in CorePlus folder.
+4. Create a folder named "Local" in CorePlus folder.
 5. Copy the language file to the folder and rename the file name to "LOCAL.json" like "zh_tw.json".
 6. Reload the CorePlus and see if the file load succeed.
 ***
