@@ -18,3 +18,4 @@
 * **[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml)**
 * **[Action Bars](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml)**
 * **[Title Messages](https://github.com/momoservertw/CorePlus/wiki/title_messages.yml)**
+* **[Vanilla Translation](https://github.com/momoservertw/CorePlus/wiki/Vanilla-Translation)**
