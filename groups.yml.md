@@ -1,4 +1,4 @@
-Grouping type of Entities and Materials.
+Grouping of entities and materials.
 > Generate new groups command: [/crp configbuilder group](https://github.com/momoservertw/CorePlus/wiki/Commands-&-Permissions)  
 > Support [placeholders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)  
 > Because the group may be the same as the type, the cases in the list are sensitive.  
