@@ -12,7 +12,7 @@
 * **[Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml)**
   * **[Location](https://github.com/momoservertw/CorePlus/wiki/location.yml)**
   * **[Blocks](https://github.com/momoservertw/CorePlus/wiki/blocks.yml)**
-* **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/groups.yml)**
+* **[Groups](https://github.com/momoservertw/CorePlus/wiki/groups.yml)**
 * **[Logs](https://github.com/momoservertw/CorePlus/wiki/logs.yml)**
 * **[Particles](https://github.com/momoservertw/CorePlus/wiki/particles.yml)**
 * **[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml)**
